@@ -1,5 +1,5 @@
 Welcome to the LSML wiki. This wiki is intended to act as a user manual and for storing developer brain dumps.
 
-[User Manual](UserManual)
+[User Manual](wiki/UserManual)
 
-[Developers](Developers)
+[Developers](wiki/Developers)
