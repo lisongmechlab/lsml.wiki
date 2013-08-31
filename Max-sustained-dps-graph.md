@@ -1,0 +1,1 @@
+This graph shows your maximum sustained dps at different ranges and which weapons are used to achieve that DPS.
