@@ -1,4 +1,3 @@
-
-* [Garage](wiki/Garage)
-* [Loadout](wiki/Loadout)
-* [Graphs](wiki/Graphs)
+* [Garage](Garage)
+* [Loadout](Loadout)
+* [Graphs](Graphs)
