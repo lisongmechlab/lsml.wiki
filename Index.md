@@ -1,4 +1,3 @@
-# Index
 Welcome to the online help for LSML. This section is currently under construction. Please excuse the mess.
 
 ### Graphs
