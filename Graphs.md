@@ -1,1 +1,1 @@
-* [Sustained DPS Graph](SustainedDPSGraph)
+* [Sustained DPS Graph](Max-sustained-dps-graph)
