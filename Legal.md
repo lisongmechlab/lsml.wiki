@@ -1,3 +1,6 @@
+### Trademarks and Copyright
+The terms 'Mech, MechWarrior, MechWarrior: Online are copyright/trademark of their respective owners. 
+
 ### LSML 
 LSML is released under the [GPL v3 license](http://www.gnu.org/licenses/gpl.html).
 
