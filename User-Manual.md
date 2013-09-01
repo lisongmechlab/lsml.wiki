@@ -2,3 +2,4 @@
 * [Garage](Garage)
 * [Loadout](Loadout)
 * [Graphs](Graphs)
+* [Common Problems/FAQ](FAQ)
