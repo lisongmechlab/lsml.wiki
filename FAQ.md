@@ -5,3 +5,7 @@
 2.  Q: I can't start the program on Windows 8. Is Windows 8 supported?
     
     A: Windows 8 is supported but a bug in the Java VM causes a registry write to fail because of insufficient permissions. The solution is to start the program as Administrator the first time, or if you don't want to do that, you can edit the registry manually. Please see this page for more info: [Windows 8 Problems](Windows-8-problems)
+
+3.  Q: Where are the program settings stored?
+    
+    A: Depends on your OS. On Linux/Mac: `~/.lsml.xml`. On Windows 7: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml`. On other Windows versions in similar locations.
