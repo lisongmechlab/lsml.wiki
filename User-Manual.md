@@ -1,7 +1,7 @@
 # Table of contents
 
 * [About](About)
-* [Running it](Running-it)
+* [Installing & Running](Install-&-Running)
 * [Garage](Garage)
 * [Loadout](Loadout)
 * [Graphs](Graphs)
