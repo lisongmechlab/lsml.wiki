@@ -7,4 +7,7 @@ The height of a weapon's stack at a given range is how much DPS that weapon is c
 
 One other interesting thing that one can see from the graph is that if the addition of another weapon doesn't change the graph, then that weapon isn't affecting your effectiveness and it may be better to bring something else.
 
-The shapes and proportions of the weapons show you which weapons to prioritize at what ranges. 
+The shapes and proportions of the weapons show you which weapons to prioritize at what ranges.
+
+### Using the graph
+The graph supports basic zoom and other functions. Try dragging and right clicking in the graph. 
