@@ -1,1 +1,1 @@
-[Building a release](Dev: Building)
+[Building a release](Dev-Building)
