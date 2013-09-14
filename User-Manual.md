@@ -7,4 +7,4 @@
 * [Graphs](Graphs)
 * [Common Problems/FAQ](FAQ)
 * [Legal](Legal)
-* [Credits](Creddit)
+* [Credits](Credits)
