@@ -8,6 +8,6 @@ New Major or minor release
 ---
 When a pre-release has been deemed stable enough, the `release-x.y` branch is merged into `master` and tagged `x.y.0` and the `release-x.y` branch is closed.
 
-New path release
+New patch release
 ---
 When a patch or hotfix needs to be released the patch is implemented as a branch of `master` and merged back into `master`, `develop` and `release-x.y`. The `master` branch commit is tagged as `x.y.z`.
