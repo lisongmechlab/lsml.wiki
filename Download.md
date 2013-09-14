@@ -1,5 +1,5 @@
 Latest version:
-[v1.0.0-rc1](https://drive.google.com/uc?id=0BwGs_CEbrerBNS0xU3J1cmMzZVk&export=download)
+[v1.0.0-rc2](https://docs.google.com/file/d/0BwGs_CEbrerBSUlzNGFHYjdYX1U)
 
 Archived versions:
 [Here](http://goo.gl/JjDke8)
