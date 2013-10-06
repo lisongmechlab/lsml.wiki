@@ -1,7 +1,7 @@
 Please follow the below procedure when reporting issues to make fixing the issue as quick as possible.
 
 1. Update to the latest version available from the download page and verify that the issue persists.
-2. Check that the "gamedir" entry in the file "C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml" points to the correct game install. The file might be located elsewhere on Windows XP, please use search to locate it. If it doesn't point to an up-to-date install please change it to point to the correct install or remove the file (this will revert your settings to defaults) and see if the issue persists.
+2. Check that the `gamedir` entry in the file `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml` points to the correct game install. The file might be located elsewhere on Windows XP, please use search to locate it. If it doesn't point to an up-to-date install please change it to point to the correct install or remove the file (this will revert your settings to defaults) and see if the issue persists.
 3. Go to the [lsml github page](https://github.com/EmilyBjoerk/lsml) and search the issue database to see if the issue is already reported (in which case you can comment on it to indicate it is affecting more users). Please use the search bar at the top where it says `This repository` it will search among the issues in the database too.
 4. If none of the above steps resolved your issue and you didn't find the issue in the database, please fill in this template:
 
