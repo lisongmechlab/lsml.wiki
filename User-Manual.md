@@ -7,5 +7,6 @@
 * [Loadout](Loadout)
 * [Graphs](Graphs)
 * [Common Problems/FAQ](FAQ)
+* [Reporting Bugs/Issues](ReportingIssues)
 * [Legal](Legal)
 * [Credits](Credits)
