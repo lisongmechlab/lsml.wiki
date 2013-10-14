@@ -20,7 +20,7 @@ Actual result:
 Expected result:
 ```
 
-and verify that the steps to reproduce actually provokes the issue by closing LSML and following the steps exactly and that you see your actual result.
+and verify that the steps to reproduce actually provokes the issue by closing LSML and following the steps exactly and that you see your actual result. Then submit a new issue with the filled in template.
 
 **Q:** Why do I have to provide all this?
 
