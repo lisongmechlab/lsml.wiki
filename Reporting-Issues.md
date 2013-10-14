@@ -22,5 +22,6 @@ Expected result:
 
 and verify that the steps to reproduce actually provokes the issue by closing LSML and following the steps exactly and that you see your actual result.
 
-Q: Why do I have to provide all this?
-A: Every one thinks in different ways, what is obvious to you might not be obvious to me. Therefore it is necessary to have precise steps to reproduce, please don't leave any steps out. The steps also allow us some insight into what might be the problem just by looking at the issue report and allows us to do a preliminary time assessment. The actual result allows us to verify that we have indeed reproduced the bug. The expected result allows us to know if the issue is a bug in the code or a needed improvement which affects priority.
+**Q:** Why do I have to provide all this?
+
+**A:** Every one thinks in different ways, what is obvious to you might not be obvious to me. Therefore it is necessary to have precise steps to reproduce, please don't leave any steps out. The steps also allow us some insight into what might be the problem just by looking at the issue report and allows us to do a preliminary time assessment. The actual result allows us to verify that we have indeed reproduced the bug. The expected result allows us to know if the issue is a bug in the code or a needed improvement which affects priority.
