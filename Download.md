@@ -1,7 +1,9 @@
-Latest version:
+## Latest version:
 [v1.1.0](https://docs.google.com/file/d/0BwGs_CEbrerBQUhJSURCUkF1d28) (2013-10-06)
+## Archived versions:
+[Here](http://goo.gl/JjDke8)
 
-Changes in 1.1.0 (2013-10-14):
+### Changes in 1.1.0 (2013-10-14):
 * Loadout panel has been compacted to make LSML usable on lower resolution screens.
 * Performance optimizations have been done. There are still some issues left though.
 * The "misc" category has been moved up in the left hand site list.
@@ -15,15 +17,12 @@ Changes in 1.1.0 (2013-10-14):
 * Changed the installer to install as a native 64 bit application as it is java and 32/64 depends on your JVM.
 * The installer will properly remember your install path from this version onwards (was previously bugged).
 
-Changes in 1.0.2 (2013-10-06):
+### Changes in 1.0.2 (2013-10-06):
 * Fixing redraw issue with mechs packing machine gun ammo (issue #146)
 * Future installers will remember custom install diretory of LSML (issue #144)
 * Fixed a typo in the splash screen (issue #136)
 * Fixed line feeds in installer's license (issue #111)
 
-Changes in 1.0.1 (2013-10-03):
+### Changes in 1.0.1 (2013-10-03):
 * Fixes issues with finding game files. It will first ask you if you wish to search manually (only if your game isn't in the standard installation, otherwise it finds it instantly). If you decide to search automatically, it will now not find every other Cry Engine based game.
 * Will now properly load old garages that had an Ilya Muromets in them. PGI changed the name of the mech in the XML files (to a much more consistent name).
-
-Archived versions:
-[Here](http://goo.gl/JjDke8)
