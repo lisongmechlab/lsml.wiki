@@ -4,12 +4,12 @@ Latest version:
 Changes in 1.1.0 (2013-10-14):
 * Loadout panel has been compacted to make LSML usable on lower resolution screens.
 * Performance optimizations have been done. There are still some issues left though.
-* The "misc" cathegory has been moved up in the left hand site list.
+* The "misc" category has been moved up in the left hand site list.
 * A manifest has been added to let windows know we are UAC aware but don't need permissions.
-* The loadout panel will show how many tonnes and slots each upgrades take.
-* Removing an engine will also automatically remove all heatsinks in it.
+* The loadout panel will show how many tonnes and slots each upgrade takes.
+* Removing an engine will also automatically remove all heat sinks in it.
 * Dragging items will now show a preview while dragging.
-* A "clone" option has been added to the right click menu on your garage and the "loadout" menu of your mech window. Use it for building an alternative loadout based on an existing one.
+* A "clone" option has been added to the right click menu on your garage and the "loadout" menu of your 'Mech window. Use it for building an alternative loadout based on an existing one.
 * Pressing cancel at a "save-to-garage" dialog while closing the program will now not close the program.
 * You can type in armor values directly.
 * Changed the installer to install as a native 64 bit application as it is java and 32/64 depends on your JVM.
