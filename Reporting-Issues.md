@@ -8,6 +8,8 @@ Please follow the below procedure when reporting issues to make fixing the issue
 ```
 LSML version: x.y.z
 
+A lsml:// link to any build that is related to the issue.
+
 Steps to reproduce:
 1. open lsml
 2. ...
