@@ -1,10 +1,10 @@
 ## Latest version:
 [v1.1.0](https://docs.google.com/file/d/0BwGs_CEbrerBQUhJSURCUkF1d28) (2013-10-06)
-## Archived versions:
-[Here](http://goo.gl/JjDke8)
 
 Donate? The short answer is help me instead, or tell your friends! :) If you really want to give me something, read the long answer is in the [FAQ](FAQ) on how to do that. 
 
+## Archived versions:
+[Here](http://goo.gl/JjDke8)
 
 ### Changes in 1.1.0 (2013-10-14):
 * Loadout panel has been compacted to make LSML usable on lower resolution screens.
