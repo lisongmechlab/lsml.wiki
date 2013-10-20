@@ -3,6 +3,9 @@
 ## Archived versions:
 [Here](http://goo.gl/JjDke8)
 
+Donate? The short answer is help me instead, or tell your friends! :) If you really want to give me something, read the long answer is in the [FAQ](FAQ) on how to do that. 
+
+
 ### Changes in 1.1.0 (2013-10-14):
 * Loadout panel has been compacted to make LSML usable on lower resolution screens.
 * Performance optimizations have been done. There are still some issues left though.
