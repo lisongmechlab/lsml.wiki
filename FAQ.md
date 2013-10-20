@@ -9,3 +9,7 @@
 3.  Q: Where are the program settings stored?
     
     A: Depends on your OS. On Linux/Mac: `~/.lsml.xml`. On Windows 7: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml`. On other Windows versions in similar locations.
+
+4.  Q: Can I donate to you? 
+
+    A: I'm not accepting monetary donations. I develop LSML in my free time with help from others; monetary donations cause all kinds of icky questions as how to split money between contributors and filling out tax forms etc. If you want to help me to make LSML a kick-tushy program, you can do that by telling your friends about it or asking me if there is something you can do to help. If you just plain want to say "Thank you" you can always send me a post card with a happy face on it or if you really want to give me something, you can buy something of my [amazon wishlist](http://www.amazon.co.uk/registry/wishlist/14Y088T861ZQ8/ref=cm_sw_r_tw_ws_okdzsb0R0CAKR).
