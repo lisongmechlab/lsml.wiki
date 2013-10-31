@@ -6,6 +6,21 @@ Donate? The short answer is help me instead, or tell your friends! :) If you rea
 ## Archived versions:
 [Here](http://goo.gl/JjDke8)
 
+### Changes in 1.2.0 (2013-10-31):
+* You can now see the number of missile tubes for each missile hardpoint!
+* UI Changes! Moving to a tabbed interface.
+* We now show stats for all weapons in the "Weapons" tab! More to come!
+* The mech selector has been moved to a tab and updated to show AMS+ECM as well as missile tube counts. The hardpoint summary was also broken up into mount location.
+* A preferences dialog has been added where you can change font size. More preferences coming later.
+* The weapon summary table shows the total damage potential for a weapon with the loaded amount of ammo.
+* A bug has been fixed where after a while LSML would start opening new mechs outside of the view.
+* LSML will now work on Linux and other Unix systems if you have the game files mounted.
+* AMS is now shown in the weapon summary.
+* AMS is now NOT counted towards your alpha strike (Ooops sorry!)
+* Item tooltips now correctly show even when you don't have a loadout open.
+* Max sustained DPS no longer shows <?> in some cases.
+* Dialog boxes will appear in the right places for people with dual screen setups (always appeared on main monitor).
+
 ### Changes in 1.1.0 (2013-10-14):
 * Loadout panel has been compacted to make LSML usable on lower resolution screens.
 * Performance optimizations have been done. There are still some issues left though.
