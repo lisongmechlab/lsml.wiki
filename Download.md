@@ -1,5 +1,5 @@
 ## Latest version:
-[v1.2.0](https://drive.google.com/folderview?id=0B2qA3jumfbXgckF0N2FKNGZUWm8) (2013-10-31)
+[v1.2.0](https://docs.google.com/file/d/0BwGs_CEbrerBY2xfbzZjTnRFVm8) (2013-10-31)
 
 Donate? The short answer is help me instead, or tell your friends! :) If you really want to give me something, read the long answer is in the [FAQ](FAQ) on how to do that. 
 
