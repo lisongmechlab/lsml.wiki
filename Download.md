@@ -1,10 +1,13 @@
 ## Latest version:
-[v1.2.0](https://docs.google.com/file/d/0BwGs_CEbrerBY2xfbzZjTnRFVm8) (2013-10-31)
+[v1.2.1](https://docs.google.com/file/d/0BwGs_CEbrerBYzVVclJ2NExLcjQ) (2013-12-03)
 
 Donate? The short answer is help me instead, or tell your friends! :) If you really want to give me something, read the long answer is in the [FAQ](FAQ) on how to do that. 
 
 ## Archived versions:
 [Here](http://goo.gl/JjDke8)
+
+### Changes in 1.2.1 (2013-12-03):
+* Fixed startup on crash after latest patch.
 
 ### Changes in 1.2.0 (2013-10-31):
 * You can now see the number of missile tubes for each missile hardpoint!
