@@ -8,5 +8,3 @@
 * [Graphs](Graphs)
 * [Common Problems/FAQ](FAQ)
 * [Reporting Bugs/Issues](Reporting-Issues)
-* [Legal](Legal)
-* [Credits](Credits)
