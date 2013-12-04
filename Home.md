@@ -18,7 +18,11 @@ To be notified of updates (at least until we get the update checker thing done) 
 
 ### [Download](wiki/Download)
 
+### [Common Problems/FAQ](FAQ)
+
 ### [User Manual](wiki/User-Manual)
+
+### [How to Report Bugs/Issues](Reporting-Issues)
 
 ### Contributing
 If you wish to contribute to the development of LSML, you can get the source code here on GitHub. Please look at the open issues for things that need fixing. Patches can be emailed to lisongmechlab@gmail.com if you regularly commit patches you can be added to the contributors on GitHub. All accepted patches will get your name listed in the credits section.
