@@ -1,5 +1,5 @@
 ### Introduction
-Li Song Mechlab (LSML) is an open source tool for making it easier to configure your 'mechs in PGI's MechWarrior Online.
+Li Song Mechlab (LSML) is an EFT-inspired, open source tool for making it easier to configure your 'mechs in PGI's MechWarrior Online.
 
 The target audience for LSML is intermediate to advanced pilots who already have a rudimentary understanding of the game mechanics.
 
