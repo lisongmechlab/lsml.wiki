@@ -32,12 +32,15 @@ I (Emily Björk) would like to thank the following people for their help with ma
 
 ### Legal Stuff
 **Trademarks and Copyright**
+
 The terms "Mech Warrior" and "Mech Warrior: Online" are copyright/trademark of their respective owners. 
 
 **License**
+
 LSML is released under the [GPL v3 license](http://www.gnu.org/licenses/gpl.html).
 
 **3rd Party Library Licenses**
+
 The libraries used in this project and their respective licenses are listed below:
 * [XStream](http://xstream.codehaus.org/) - [BSD license](http://xstream.codehaus.org/license.html)
 * [JFreeChart](http://www.jfree.org/jfreechart/) - [LGPL license](http://www.gnu.org/licenses/lgpl.html)
