@@ -13,14 +13,12 @@ The main design goals for LSML are:
 
 LSML is being actively developed in the contributors' free time with feature releases planned every few months and bug fix releases as soon as they are found.
 
-### Installing
-Please go to the download page to get the latest version: [Download](wiki/Download). LSML uses a standard MSI installer package. (It should work in wine on linux, if it doesn't you can extract the .jar file and run it directly, the .exe file is just a convenience.)
-
 ### Getting updates/Following us
 To be notified of updates (at least until we get the update checker thing done) you can follow us on [Google+](https://plus.google.com/u/1/102929483833102017312) (preferred) or on [facebook](https://www.facebook.com/lisongmechlab) (may lag a bit).
 
-### Getting started
-The online user manual is your place to look for help and how to get started: [User Manual](wiki/User-Manual)
+### [Download](wiki/Download)
+
+### [User Manual](wiki/User-Manual)
 
 ### Contributing
 If you wish to contribute to the development of LSML, you can get the source code here on GitHub. Please look at the open issues for things that need fixing. Patches can be emailed to lisongmechlab@gmail.com if you regularly commit patches you can be added to the contributors on GitHub. All accepted patches will get your name listed in the credits section.
