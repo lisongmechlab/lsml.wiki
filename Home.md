@@ -14,7 +14,7 @@ The main design goals for LSML are:
 LSML is being actively developed in the contributors' free time with feature releases planned every few months and bug fix releases as soon as they are found.
 
 ### Getting updates/Following us
-To be notified of updates (at least until we get the update checker thing done) you can follow us on [Google+](https://plus.google.com/u/1/102929483833102017312) (preferred) or on [facebook](https://www.facebook.com/lisongmechlab) (may lag a bit).
+To be notified of updates (at least until we get the update checker thing done) you can follow us on **[Google+](https://plus.google.com/u/1/102929483833102017312)** (preferred) or on **[Facebook](https://www.facebook.com/lisongmechlab)** (may lag a bit).
 
 ### [Download](wiki/Download)
 
