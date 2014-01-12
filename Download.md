@@ -1,10 +1,27 @@
 ## Latest version:
-[v1.2.1](https://docs.google.com/file/d/0BwGs_CEbrerBYzVVclJ2NExLcjQ) (2013-12-03)
+[v1.3.0](https://docs.google.com/file/d/0BwGs_CEbrerBMU01S0Y2QktpZmM) (2014-01-12)
 
 Donate? The short answer is help me instead, or tell your friends! :) If you really want to give me something, read the long answer is in the [FAQ](FAQ) on how to do that. 
 
 ## Archived versions:
 [Here](http://goo.gl/JjDke8)
+
+### Changes in 1.3.0 (2014-01-12):
+* Trampoline links, you can now share LSML builds using HTTP links so they will work in teamspeak, forums etc.
+* Undo support in the garage and mech loadout.
+* Max sustained DPS will now not assume all weapons are in range (SLAS and LRMs will not stack etc).
+* In relation to the above, you are now able to choose the range to calculate DPS for or select "optimal".
+* Ghost heat is calculated for an alpha strike and showing in the heat panel of your loadout.
+* Better crash/issue reporting, when an exception is not caught an error will be shown to the user with instructions to email it to the devs.
+* You can now pin LSML to the windows 7/8 taskbar.
+* DPS and heat metrics now can take your fast fire efficiency into account.
+* Weapons are now sorted in a more reasonable manner.
+* Minor color tweaks.
+* Fixing more dialog boxes appearing in the wrong place.
+* The heat sinks number will turn red if you have less than 10 to signify you can't launch the mech.
+* The graph legends for DPS graph have been moved to a better location inside the graph area.
+* Rewrote the weapon summary table to fix a few display bugs.
+* Fixed a few null-pointer exception bugs.
 
 ### Changes in 1.2.1 (2013-12-03):
 * Fixed startup on crash after latest patch.
