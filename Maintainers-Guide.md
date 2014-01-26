@@ -27,13 +27,13 @@ Typically you'll build the JAR file from eclipse:
 ## Building the installer(s)
 We use WiX Toolset for building installers. The .wxs file accepts a parameter "g_64bit" which should be set to "yes" if building a 64bit installer or "no" otherwise. The typical way of building the installers is this:
 
-candle -d"g_64bit"=yes *.wxs
-light -ext WixUIExtension *.wixobj
-mv "LSML Setup.msi" "LSML Setup-x.y.z (64bit).msi"
+    candle -d"g_64bit"=yes *.wxs
+    light -ext WixUIExtension *.wixobj
+    mv "LSML Setup.msi" "LSML Setup-x.y.z (64bit).msi"
 
-candle -d"g_64bit"=no *.wxs
-light -ext WixUIExtension *.wixobj
-mv "LSML Setup.msi" "LSML Setup-x.y.z (32bit).msi"
+    candle -d"g_64bit"=no *.wxs
+    light -ext WixUIExtension *.wixobj
+    mv "LSML Setup.msi" "LSML Setup-x.y.z (32bit).msi"
 
 ## Publishing the release
 If you are allowed to publish a release, you will have been given access to a shared google drive folder where to put the built .msi installers from the previous step. 
