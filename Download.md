@@ -1,5 +1,6 @@
 ## Latest version:
 [v1.3.1 (64bit)](https://docs.google.com/file/d/0BwGs_CEbrerBdi05UkdYNjRRRUU) (2014-01-26)
+
 [v1.3.1 (32bit)](https://docs.google.com/file/d/0BwGs_CEbrerBOFZqbGJnZ3A2R2c) (2014-01-26)
 
 Donate? The short answer is help me instead, or tell your friends! :) If you really want to give me something, read the long answer is in the [FAQ](FAQ) on how to do that. 
