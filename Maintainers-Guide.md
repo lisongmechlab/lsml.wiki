@@ -19,10 +19,10 @@ In the branch which the release is made from (release/x.y.z or hotfix/x.y.z) alt
 
 ## Building the JAR
 Typically you'll build the JAR file from eclipse:
-1) Right click the LSML project and choose `Export...` 
-2) Select `Runnable JAR file`
-3) Make sure the "Launch configuration" reads: `ProgramInit - LSML` and "Export destination" reads: `LSML\build\lsml.jar`, also check that "Library handling" is set to `Package required libraries into generated JAR`.
-4) Click finish.
+1 Right click the LSML project and choose `Export...` 
+2 Select `Runnable JAR file`
+3 Make sure the "Launch configuration" reads: `ProgramInit - LSML` and "Export destination" reads: `LSML\build\lsml.jar`, also check that "Library handling" is set to `Package required libraries into generated JAR`.
+4 Click finish.
 
 ## Building the installer(s)
 We use WiX Toolset for building installers. The .wxs file accepts a parameter "g_64bit" which should be set to "yes" if building a 64bit installer or "no" otherwise. The typical way of building the installers is this:
