@@ -19,7 +19,7 @@ To be notified of updates (at least until we get the update checker thing done) 
 ### Screenshots
 There are screenshots on the [Google+](https://plus.google.com/u/1/102929483833102017312) profile.
 
-### [Download](wiki/Download)
+### [Download](https://github.com/EmilyBjoerk/lsml/releases)
 
 ### [Common Problems/FAQ](wiki/FAQ)
 
