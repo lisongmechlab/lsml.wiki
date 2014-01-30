@@ -15,7 +15,7 @@ LSML is being actively developed in the contributors' free time with feature rel
 
 ### Getting updates/Following us
 To be notified of updates (at least until we get the update checker thing done) you can follow us on **[Google+](https://plus.google.com/u/1/102929483833102017312)** (preferred) or on **[Facebook](https://www.facebook.com/lisongmechlab)** (may lag a bit).
-[Google+](https://plus.google.com/105397558916882187005)
+[Google+](https://plus.google.com/105397558916882187005" rel="publisher)
 
 ### Screenshots
 There are screenshots on the [Google+](https://plus.google.com/u/1/102929483833102017312) profile.
