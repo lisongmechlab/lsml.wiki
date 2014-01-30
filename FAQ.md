@@ -1,4 +1,4 @@
-**Q: I accidentally selected the public test install and now LSML won't start!
+**Q: I accidentally selected the public test install and now LSML won't start!**
 A: Just remove the settings file and try again, it is located  here: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml` on Windows 7 (Vista/XP should be somewhere similar), and here: `~/.lsml.xml` on Linux.
 
 **Q: The "max sustained DPS" number is much higher than Smurfy's. What gives?**  
