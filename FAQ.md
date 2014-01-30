@@ -1,3 +1,6 @@
+**Q: I accidentally selected the public test install and now LSML won't start!
+A: Just remove the settings file and try again, it is located  here: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml` on Windows 7 (Vista/XP should be somewhere similar), and here: `~/.lsml.xml` on Linux.
+
 **Q: The "max sustained DPS" number is much higher than Smurfy's. What gives?**  
 A: Smurfy calculates their sustained DPS assuming that you fire all weapons as often as you can. LSML assumes that the pilot will fire the weapons that give the highest damage per heat first and then fire any remaining weapons if and only if there is headroom in the heat to do that. The effect is that if you add a Gauss Rifle in Smurfy then add a PPC, your sustained DPS will drop because the PPC will increase the total heat generated. For LSML doing the same exercise increases your sustained DPS as you'll only fire the PPC when you can do that without overheating.
 
