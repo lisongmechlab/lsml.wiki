@@ -1,5 +1,5 @@
 ### About the garage
-The garage is what some would call your "mechlab" or "drop ship"; It's basically where all your 'mech configurations are stored. In LSML all mechs are stored together, you don't save individual mechs. You add 'mechs to your garage and save the garage to a file.
+The garage is what some would call your "mechlab" or "drop ship"; It's basically where all your 'mech configurations are stored. In LSML all mechs are stored together, you don't save individual mechs. You add 'mechs to your garage and save the garage, with all your mechs, to a file.
 
 ### Loading/Saving
 The last used garage is opened automatically on program start. The currently open garage is saved automatically on exit and when you open another garage. If you open a 'mech loadout from the garage, all changes are automatically saved to the mech. If you do not wish to alter your saved loadout, use 'clone' from the 'Loadout' menu to create a copy which you can edit.
