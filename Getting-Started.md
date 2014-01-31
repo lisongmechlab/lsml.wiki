@@ -14,6 +14,8 @@ On first start, LSML will check the default install locations for the game, if i
 
 If for some reason LSML has locked onto the wrong Mechwarrior Online install (like a public test client) you can remove the LSML settings file. Instructions for finding it can be found in the [FAQ](FAQ).
 
+Once LSML has found and parsed your game files, it will prompt you to create or open a garage. As you probably don't have a garage yet, click "Create" and select a file to save it to. You can read more in the [Garage](Garage) section in the [User Manual](User-Manual).
+
 Occasionally PGI changes some things in the data files which require an LSML update. We do try our best to create a hotfix release within a day or two if this happens so don't panic! :) So, although inconvenient, please check for an update if LSML stops working after a patch.
 
 **And there you have it!**
