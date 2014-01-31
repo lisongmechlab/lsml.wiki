@@ -5,8 +5,7 @@ While we do our best to keep this manual up to date and packed with useful infor
 # Table of contents
 
 * [About](About)
-* [Download](Download)
-* [Installing & Running](Install-&-Running)
+* [Getting Started](Getting-Started)
 * [Garage](Garage)
 * [Loadout](Loadout)
 * [Graphs](Graphs)
