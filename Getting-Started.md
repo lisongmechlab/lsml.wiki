@@ -5,7 +5,7 @@ First off, if you have not already done so, head over to http://li-soft.org and 
 Unless you have a 32bit OS such as Windows Vista 32bit or Windows XP 32bit, you should take the 64bit installer. Linux and Mac users currently have to run from source, please see the [developer pages](Developers). In the future this may change if there is a demand for it or some one willing to package and maintain these releases for me.
 
 ### Installing Java
-LSML is written in Java and you need to have the Java TM Runtime installed, don't worry, if it is not installed, you will be prompted to install it. At least version 7 is required. It does not matter if you have a 64bit or 32bit Java Runtime, LSML will run fine on either. That means, you can safely use the 64bit LSML installer with the 32bit Java runtime, or the other way around (no idea why you would do that but still!).
+LSML is written in Java and you need to have the Java TM Runtime installed. Don't worry! If it is not installed, you will be prompted to install it. At least version 7 is required. It does not matter if you have a 64bit or 32bit Java Runtime, LSML will run fine on either. That means, you can safely use the 64bit LSML installer with the 32bit Java runtime, or the other way around (no idea why you would do that but still!).
 
 ### First use
 LSML parses the game files for up-to-date information about all items in the game. So when you patch your game, LSML is automatically using the latest values.
