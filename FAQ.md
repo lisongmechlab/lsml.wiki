@@ -1,3 +1,6 @@
+**Q: LSML stopped working after the patch, what do I do? **
+A: Please keep calm and wait a few hours, most likely I already know about it and I'm working feverishly to get a patch out. Just sit tight.
+
 **Q: I accidentally selected the public test install and now LSML won't start!**
 A: Just remove the settings file and try again, it is located  here: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml` on Windows 7 (Vista/XP should be somewhere similar), and here: `~/.lsml.xml` on Linux.
 
