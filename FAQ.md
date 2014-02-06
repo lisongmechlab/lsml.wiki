@@ -1,4 +1,4 @@
-**Q: LSML stopped working after the patch, what do I do? **
+**Q: LSML stopped working after the patch, what do I do?**
 A: Please keep calm and wait a few hours, most likely I already know about it and I'm working feverishly to get a patch out. Just sit tight.
 
 **Q: I accidentally selected the public test install and now LSML won't start!**
