@@ -8,6 +8,7 @@ While we do our best to keep this manual up to date and packed with useful infor
 * [Getting Started](Getting-Started)
 * [Garage](Garage)
 * [Loadout](Loadout)
+* * [Automatic Armor Distribution](AutoArmor)
 * [Graphs](Graphs)
 * [Common Problems/FAQ](FAQ)
 * [Reporting Bugs/Issues](Reporting-Issues)
