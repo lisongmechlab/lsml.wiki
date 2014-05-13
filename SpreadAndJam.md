@@ -19,3 +19,5 @@ You can easily see the falloff on range by adding a LB 10-X AC to a loadout with
 The data files contains a _spread value_ which has no documented meaning. After much research we have come to the conclusion that the spread value is the standard deviation of a normal distribution with mean 0. By assuming a target area as a circular area with radius 6 meters we can statistically calculate how many bullets will hit this target area and derive the damage.
 
 As a reference, an atlas is reported around 16 meters tall and judging from for example [this image](http://www.dealspwn.com/writer/wordpress/wp-content/uploads/2012/06/mwo-atlas-540x284.jpg) then the ratio of height to width is ~1.3 so that would make the atlas about 12 meters wide, or you could inscribe a circle of radius 6 meters in the torso area.
+
+So the damage is calculated for that size, when shooting at a smaller target the actual damage will of course be lower.
