@@ -5,7 +5,7 @@ The purpose of AAD is to shorten the time it takes to get your armor just right.
 ## Usage
 There are two sliders, _Amount_ and _Front/Back_ in the AAD panel on your 'mech loadout.
 
-Drag the _Amount_ slider to set the total amount of armor you want on your loadout. It will round down to the closest half ton and distribute armor points on your mech in an attempt to reach the wanted amount. Armor points are distributed among all components that are not manually set, according to a few rules described in "How it works". If you adjust the armor values of some component manually, the other components will have their armor values automatically adjusted to meet the wanted value. 
+Drag the _Amount_ slider to set the total amount of armor you want on your loadout. It will round down to the closest half ton and distribute armor points on your mech in an attempt to reach the wanted amount. Armor points are distributed among all components that are not manually set, according to a few rules described in "How it works". If you adjust the armor values of some component manually, the other components will have their armor values automatically adjusted to compensate so that you always have the amount set on the slider. 
 
 You can drag the _Front/Back_ slider to adjust how you would like AAD to distribute armor between front and back sides of the components. The value under the slide is the ratio between front and back armor. I.e. setting the slider to 6, will make sure that your front has 6 times more armor than your back.
 
