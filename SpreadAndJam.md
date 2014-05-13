@@ -18,7 +18,10 @@ The expected cool down during double fire is then:
 
 ECD = (1 - P_jam) * CD / 2 + P_jam * JT
 
-In other words we have a (1 - P_jam) chance to not jam which means we have fired two rounds during one cool down so effectively the cool down has been halved when this happens. When it jams (P_jam) it takes JT seconds to cool down and recover from the jam.
+In other words we have a (1 - P_jam) chance to not jam which means we 
+have fired two rounds during one cool down so effectively the cool down
+has been halved when this happens. When it jams (P_jam) it takes JT 
+seconds to cool down and recover from the jam.
 
 ````
 
