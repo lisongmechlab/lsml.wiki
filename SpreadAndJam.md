@@ -1,0 +1,21 @@
+LSML shows a lot of statistically derived values and for most weapons these are straight forward. However for the Ultra AC/5 and LB 10-X AC and Machine Gun there are a few caveats. 
+
+## Ultra AC/5
+The UAC/5 can fire twice in a cool down period. But each such double-shot runs the chance of jamming the gun for a time. The maximum and sustained DPS values shown for the UAC/5 are statistically expected values when using double firing on every shot (i.e. button down firing).
+
+However, the Burst DPS value will show how much damage you can expect the UAC/5 to put out in a specific time interval, and if the interval is low then the burst will be higher than the max expected DPS. 
+
+### The Math
+TBD
+
+## LB 10-X AC
+The LB 10-X AC fires bullets in a cone. Although each bullet has a very long range, the effective range of the weapon is much shorter due to the spread.
+
+In LSML all damage statistics are conditioned on range and the damage values for LB 10-X AC will take the spread into account in the damage. Because of this, the alpha/DPS/burst values may differ from other tools that do not take the spread into account.
+
+You can easily see the falloff on range by adding a LB 10-X AC to a loadout with an engine and opening the damage graph.
+
+### The Math
+The data files contains a _spread value_ which has no documented meaning. After much research we have come to the conclusion that the spread value is the standard deviation of a normal distribution with mean 0. By assuming a target area as a circular area with radius 6 meters we can statistically calculate how many bullets will hit this target area and derive the damage.
+
+As a reference, an atlas is reported around 16 meters tall and judging from for example [this image](http://www.dealspwn.com/writer/wordpress/wp-content/uploads/2012/06/mwo-atlas-540x284.jpg) then the ratio of height to width is ~1.3 so that would make the atlas about 12 meters wide, or you could inscribe a circle of radius 6 meters in the torso area.
