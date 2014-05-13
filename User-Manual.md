@@ -9,6 +9,7 @@ While we do our best to keep this manual up to date and packed with useful infor
 * [Garage](Garage)
 * [Loadout](Loadout)
 * [Automatic Armor Distribution](AutoArmor)
+* [U-AC/5 and LB 10-X AC peculiarities](SpreadAndJam)
 * [Graphs](Graphs)
 * [Common Problems/FAQ](FAQ)
 * [Reporting Bugs/Issues](Reporting-Issues)
