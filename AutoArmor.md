@@ -1,6 +1,6 @@
 Starting from version 1.5.0, LSML has a feature dubbed _Automatic Armor Distribution_ (Shortened to AAD here).
 
-The purpose of AAD is to shorten the time it takes to get your armor just right. It's a tool that'll assist you, it's not intended to be fully automagic. 
+The purpose of AAD is to shorten the time it takes to get your armor just right. It's a tool that'll assist you, it's not intended to be fully automagic but rather make the process of distributing your armor faster.
 
 ## Usage
 There are two sliders, _Amount_ and _Front/Back_ in the AAD panel on your 'mech loadout.
