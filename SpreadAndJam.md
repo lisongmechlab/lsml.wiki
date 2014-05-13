@@ -6,7 +6,24 @@ The UAC/5 can fire twice in a cool down period. But each such double-shot runs t
 However, the Burst DPS value will show how much damage you can expect the UAC/5 to put out in a specific time interval, and if the interval is low then the burst will be higher than the max expected DPS. 
 
 ### The Math
-TBD
+We calculate the statistical cool down between shots for weapons capable of double fire.
+
+````
+Define:
+P_jam := probability that weapon will jam when double fired.
+CD    := cool down, or more specifically, time between shots.
+JT    := jammed time, if the weapon jams, it is unavailable for this time.
+
+The expected cool down during double fire is then:
+
+ECD = (1 - P_jam) * CD / 2 + P_jam * JT
+
+In other words we have a (1 - P_jam) chance to not jam which means we have fired two rounds during one cool down so effectively the cool down has been halved when this happens. When it jams (P_jam) it takes JT seconds to cool down and recover from the jam.
+
+````
+
+## Machine Gun
+Functions the same as LB 10-X (below).
 
 ## LB 10-X AC
 The LB 10-X AC fires bullets in a cone. Although each bullet has a very long range, the effective range of the weapon is much shorter due to the spread.
@@ -24,11 +41,11 @@ So the damage is calculated for that size, when shooting at a smaller target the
 
 ````
 maxAngle = arctan(targetRadius, range) * 180 / pi
-angle = N(0, spread)
+angle ~ N(0, spread)
 P_hit = P( -maxAngle <= angle; angle <= +maxAngle)
 
-X = (angle - 0) / spread  ~ N(0,1) ->
--> P_hit = CDF(maxAngle/spread) - CDF(-maxAngle/spread) = ->
+X = (angle - 0) / spread  ~ N(0,1)
+-> P_hit = CDF(maxAngle/spread) - CDF(-maxAngle/spread)
 -> P_hit = 2*CDF(maxangle/spread) - 1
 
 Where CDF is the Cummulative Distribution Function for 
