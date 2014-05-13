@@ -28,7 +28,9 @@ angle = N(0, spread)
 P_hit = P( -maxAngle <= angle; angle <= +maxAngle)
 
 X = (angle - 0) / spread  ~ N(0,1) ->
--> P_hit = CDF(maxAngle/spread) - CDF(-maxAngle/spread) = 2*CDF(maxangle/spread) - 1
+-> P_hit = CDF(maxAngle/spread) - CDF(-maxAngle/spread) = ->
+-> P_hit = 2*CDF(maxangle/spread) - 1
 
-Where CDF is the Cummulative Distribution Function for standard normal distribution: N(0,1).
+Where CDF is the Cummulative Distribution Function for 
+standard normal distribution: N(0,1).
 ````
