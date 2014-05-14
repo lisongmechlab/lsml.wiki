@@ -6,23 +6,24 @@ The UAC/5 can fire twice in a cool down period. But each such double-shot runs t
 However, the Burst DPS value will show how much damage you can expect the UAC/5 to put out in a specific time interval, and if the interval is low then the burst will be higher than the max expected DPS. 
 
 ### The Math
-We calculate the statistical cool down between shots for weapons capable of double fire.
+We calculate the statistical rate of fire like this:
 
 ````
 Define:
 P_jam := probability that weapon will jam when double fired.
-CD    := cool down, or more specifically, time between shots.
+CD    := cool down, or more specifically, time between shots 
+        (including fast fire if applicable).
 JT    := jammed time, if the weapon jams, it is unavailable for this time.
 
-The expected cool down during double fire is then:
+Assume the user tries to double fire 'k' times. The amount of time 
+it will take is: 
+    T = k*P_jam*(CD + JT) + k*(1 - P_jam)*CD
 
-ECD = (1 - P_jam) * CD / 2 + P_jam * JT
+And the number of rounds fired is:
 
-In other words we have a (1 - P_jam) chance to not jam which means we 
-have fired two rounds during one cool down so effectively the cool down
-has been halved when this happens. When it jams (P_jam) it takes JT 
-seconds to cool down and recover from the jam.
+    F = k*P_jam + k*(1 - P_jam)*2
 
+ROF = T / F = ... = (P_jam*JT + CD) / (2 - P_jam)
 ````
 
 ## Machine Gun
