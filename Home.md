@@ -9,3 +9,6 @@ The Fine Manual, when some one tells you to RTFM, check the Frequently Axed Ques
 
 ### [Developers](wiki/Developers).
 Hackers, wiz kids, translators, maintainers, contributors; you are probably looking for this.
+
+### [MWO Mechanics](wiki/Mechanics)
+A personal note space for various game mechanics and math.
