@@ -13,4 +13,5 @@ While we do our best to keep this manual up to date and packed with useful infor
 * [Graphs](Graphs)
 * [Common Problems/FAQ](FAQ)
 * [Reporting Bugs/Issues](Reporting-Issues)
+* [Release Labels](Labeling)
 * [Legal](Legal)
