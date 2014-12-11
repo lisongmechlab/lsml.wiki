@@ -20,6 +20,9 @@ All the quirks of the mech, equipped modules and equipment as well as efficienci
 ### Statistical U-AC/LB-X Damage
 LSML applies a statistical simulation to calculate the expected DPS and burst damage that Ultra-AC type weapons will do when double fired. It will also calculate how the spread of LB-X type weapons affects the DPS and alpha strike.
 
+### Environmental Heat
+Ever wondered how that laser boat will fare on Terra Therma? Just select it from the environment drop-down on the loadout to see for your self! All stats will be updated with the heat levels from the environment.
+
 ### Proper Sustained DPS
 Existing mechlabs show the naive sustained DPS assuming all weapons are fired equally often. LSML will calculate the highest possible sustained DPS at all ranges by assuming the pilot will fire the most heat-effective weapons without triggering ghost heat. This results in a much more accurate and often higher sustained DPS.
 
