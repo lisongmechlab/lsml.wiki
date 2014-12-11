@@ -12,5 +12,5 @@
  * [FAQ](FAQ)
  * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
- * Release Labels
+ * [Release Labels](Labeling)
 * [Legal & License](Legal)
