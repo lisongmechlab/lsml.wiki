@@ -13,4 +13,7 @@
  * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
  * [Release Labels](Labeling)
+ * [Release Cycle](Dev-Release-Cycle)
+ * [Release Checklist](Dev-Release-Checklist)
+ * [Building a Release](Dev-Building)
 * [Legal & License](Legal)
