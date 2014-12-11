@@ -7,7 +7,7 @@
  * [Loadout](Loadout)
  * [Automatic Armor Distribution](Automatic-Armor-Distribution)
  * [Smart Place](Smart-Place)
- * [DPS/Burst Stats](Statistics)
+ * [Loadout Stats](Statistics)
  * [Graphs](Graphs)
  * [FAQ](FAQ)
  * [Reporting Bugs](Reporting-Issues)
