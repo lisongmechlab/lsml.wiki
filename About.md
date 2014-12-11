@@ -17,14 +17,17 @@ Some of the unique features of LSML include:
 ### Quirks
 All the quirks of the mech, equipped modules and equipment as well as efficiencies are always used when calculating the stats of the mech. Hover the mouse over the "Quirks Summary" in the top right of your loadout to see what quirks are being applied.
 
-### Statistical U-AC/LB-X damage
-LSML applies a statistical simulation to calculate the expected DPS and burst damage that Ultra AC type weapons will do when double fired. It will also calculate how the spread of LB-X type weapons affects the DPS and alpha strike.
+### Statistical U-AC/LB-X Damage
+LSML applies a statistical simulation to calculate the expected DPS and burst damage that Ultra-AC type weapons will do when double fired. It will also calculate how the spread of LB-X type weapons affects the DPS and alpha strike.
 
 ### Proper Sustained DPS
 Existing mechlabs show the naive sustained DPS assuming all weapons are fired equally often. LSML will calculate the highest possible sustained DPS at all ranges by assuming the pilot will fire the most heat-effective weapons without triggering ghost heat. This results in a much more accurate and often higher sustained DPS.
 
-### Critical hit simulation
+### Critical Hit Simulation
 By keeping the mouse pointer over items that are equipped on the loadout, LSML will display a tooltip that contains information about how likely that item is to be destroyed by critical hits after armor is stripped. Use this to buffer your equipment optimally.
+
+### Combat Seconds
+The ammo summary will group weapons by ammo type and tell you how long you can continuously fire each type of weapon until you run out of ammo. Use this to balance ammo between weapons so that you can stay at maximal efficiency until the end.
 
 ### Smart-Place
 Some times an item can be placed only by moving other items around, LSML makes this process easy with "Smart-Place". When an item is half-grayed out it means that it might fit if stuff is juggled around. Double clicking such an item will attempt to do that for you automatically. So when building mechs, you can just double click everything you want from the equipment panel; worry about the exact placement when you have decided what will be on there in the first place.
