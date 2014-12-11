@@ -9,6 +9,14 @@ Most conventional mechlabs show the same DPS for the U-AC/5 and AC/5 although th
 ## LB-X Type Weapons
 The LB-X type weapons have long range on paper but due to the spread of the projectiles the effective range in practice is much shorter. LSML assumes that the target is roughly the size of an atlas upper body and calculates the statistical average damage the LB-X type weapons will do due to spread.
 
+## Burst Damage
+LSML allows you to select the time that you expect an encounter to last. Using this time window LSML will then calculate the total burst damage that can be dealt in this limited time window. This is useful for hit-and-run type of loadouts, or to simply see how much damage that you can churn out before overheating (just set the encounter time to the same time as "time to overheat").
+
+Note that burst damage is calculated through a statistical simulation. Some times adding a cool down module or enabling fast fire will not affect the burst damage. This is because the module or fast fire doesn't reduce the cooldown enough to get in one more shot in the limited time window that is being simulated. And this is correct behavior.
+
+### For example:
+If you only have 5 seconds to shoot and the weapons take 10 seconds to reload, you're only going to be able to shoot once. If a cool down module reduces the cool down to 7 seconds, you can still only shoot once in a 5 second window. So, even though your DPS has gone up by a factor of 30% the burst damage for a 5 second window hasn't changed, but if the window size would have been longer, say 8 seconds, then the burst damage would have been affected.
+
 ## Sustained DPS
 The sustained DPS value is a bit higher than on for example Smurfy's. Other mechlabs typically calculate the sustained DPS assuming that the pilot fires everything they've got all the time. This is rarely the case for a skilled pilot. So LSML assumes that the pilot will always prioritize the most heat effective weapons for the current range and is able to fire their weapons in a fashion that does not cause ghost heat.
 
