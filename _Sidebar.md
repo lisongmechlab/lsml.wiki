@@ -5,7 +5,7 @@
  * [Getting Started](Getting-Started)
  * [Garage](Garage)
  * [Loadout](Loadout)
- * [Automatic Armor Distribution](Auto-Armor)
+ * [Automatic Armor Distribution](Automatic-Armor-Distribution)
  * [Smart Place](Smart-Place)
  * [DPS/Burst Stats](Statistics)
  * [Graphs](Graphs)
