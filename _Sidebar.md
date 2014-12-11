@@ -1,3 +1,4 @@
+* [Home](https://github.com/EmilyBjoerk/lsml/wiki)
 * [About](About)
 * [Screenshots](Screenshots)
 * User Manual
