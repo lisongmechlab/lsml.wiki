@@ -33,3 +33,6 @@ A: Depends on your OS. On Linux/Mac: `~/.lsml.xml`. On Windows 7: `C:\Users\%USE
 
 **Q: Can I donate to you?**  
 A: Yes you can. Please use Flattr: https://flattr.com/thing/2612780/Li-Song-Mechlab Unfortunately I cannot accept donations through PayPal as they have a tendency to freeze accounts that accept donations that are not a registered non-profit organization or a charitable cause. And no matter how I twist and turn it, I'm not a charitable cause...
+
+**Q: Why is my firewall asking to allow LSML to connect to the internet?**
+A: Most likely you're seeing the Java Update Checker trying to connect to the internet not LSML. LSML will only ever communicate over the internet to download from, or upload builds to http://mwo.smurfy-net.de on your explicit request. However, LSML will open a listening port on localhost (127.0.0.1) to be able to open LSML links in the current window (as opposed to opening a new window each time). This port cannot be used to receive or transmit data to the internet. But if you have your tinfoil cap on, you can disallow LSML to bind a port in your firewall and LSML will function as normal but you need to manually import links (Mech->Import on the menubar).
