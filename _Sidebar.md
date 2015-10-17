@@ -12,6 +12,7 @@
  * [FAQ](FAQ)
  * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
+ * [Application Architecture](Architecture)
  * [Release Labels](Labeling)
  * [Release Cycle](Dev-Release-Cycle)
  * [Building a Release](Dev-Building)
