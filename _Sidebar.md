@@ -10,6 +10,7 @@
  * [Loadout Stats](Statistics)
  * [Graphs](Graphs)
  * [FAQ](FAQ)
+ * [Adding custom mechs](Custom-Mechs)
  * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
  * [Application Architecture](Architecture)
