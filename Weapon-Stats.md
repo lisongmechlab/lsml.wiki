@@ -21,4 +21,4 @@ In LSML all damage statistics are conditioned on range. This means that whenever
 
 **LSML will also assume you are double firing all weapons capable of it.** LSML does this by calculating the average time between shots when double tapping by statistically modelling the weapon based on the jam chance and jam time given in the data files. This is why the CD values of Ultra AC type weapons doesn't agree with what you see in game or in Smurfy.
 
-**LSML will take into account the effects of weapon modules, quirks, pilot efficiencies, targeting computers etc. to give you the most accurate statistics possible.
+**LSML will take into account the effects of weapon modules, quirks, pilot efficiencies, targeting computers, map heat, ghost heat** etc. to give you the most accurate statistics possible.
