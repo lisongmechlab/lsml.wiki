@@ -8,6 +8,7 @@
  * [Automatic Armor Distribution](Automatic-Armor-Distribution)
  * [Smart Place](Smart-Place)
  * [Loadout Stats](Statistics)
+ * [Weapon Stats](Weapon-Stats)
  * [Graphs](Graphs)
  * [FAQ](FAQ)
  * [Adding custom mechs](Custom-Mechs)
