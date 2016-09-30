@@ -19,4 +19,6 @@ In LSML all damage statistics are conditioned on range. This means that whenever
 
 **LSML will take spread of weapons into account** (LB-type weapons, SRMs and Machineguns) when calculating stats over range. The spread is calculated assuming your trying to hit a target with a radius of 6 meters. Scale in MWO is a bit out of whack but a CN-9 is about 16 m tall according to [this post](http://mwomercs.com/forums/topic/168452-size-of-battlemechsmeters-or-bananas/page__view__findpost__p__3655220). So 6 m radius (12 m diameter) should mean that if you shoot at the center of mass of a medium ish 'Mech you should statistically get around the damage reported by LSML.
 
-**LSML will also assume you are double firing all weapons capable of it.** LSML does this by calculating the average time between shots when double tapping by statistically modelling the weapon based on the jam chance and jam time given in the data files. This is why the CD values of Ultra AC type weapons doesn't agree with what you see in game or in Smurfy. 
+**LSML will also assume you are double firing all weapons capable of it.** LSML does this by calculating the average time between shots when double tapping by statistically modelling the weapon based on the jam chance and jam time given in the data files. This is why the CD values of Ultra AC type weapons doesn't agree with what you see in game or in Smurfy.
+
+**LSML will take into account the effects of weapon modules, quirks, pilot efficiencies, targeting computers etc. to give you the most accurate statistics possible.
