@@ -15,6 +15,7 @@
  * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
  * [Application Architecture](Architecture)
+ * [Build Environment](Build-Environment)
  * [Release Labels](Labeling)
  * [Release Cycle](Dev-Release-Cycle)
  * [Building a Release](Dev-Building)
