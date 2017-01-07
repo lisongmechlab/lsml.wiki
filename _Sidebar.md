@@ -16,7 +16,6 @@
 * Developer Manual
  * [How To Contribute](HowToContribute)
  * [Application Architecture](Architecture)
- * [Release Labels](Labeling)
  * [Building a Release](Building-a-Release)
  * [Maths](Dev-Maths)
 * [Legal & License](Legal)
