@@ -18,7 +18,6 @@
  * [Application Architecture](Architecture)
  * [Build Environment](Build-Environment)
  * [Release Labels](Labeling)
- * [Release Cycle](Dev-Release-Cycle)
  * [Building a Release](Building-a-Release)
  * [Maths](Dev-Maths)
 * [Legal & License](Legal)
