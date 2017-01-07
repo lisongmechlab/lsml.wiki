@@ -14,6 +14,7 @@
  * [Adding custom mechs](Custom-Mechs)
  * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
+ * [How To Contribute](HowToContribute)
  * [Application Architecture](Architecture)
  * [Build Environment](Build-Environment)
  * [Release Labels](Labeling)
