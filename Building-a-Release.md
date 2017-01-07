@@ -10,3 +10,6 @@ Make sure you have [WixToolset](http://wixtoolset.org/) installed and on your pa
 10. Push relevant branches.
 11. Compose release notes from issues.
 12. Upload to github and post to mwomercs forums and facebook.
+
+## Do not commit a `data_cache.xml` with a version number other than `(develop)` to the repository!
+The Travis CI server doesn't have a MWO install (obviously...) and thus is reliant on the data cache being present. And to run from the data cache the version number must match what the CI server is running and this will always be `(develop)`. 
