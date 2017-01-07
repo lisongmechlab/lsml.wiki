@@ -1,6 +1,6 @@
 Make sure you have [WixToolset](http://wixtoolset.org/) installed and on your path!
 
-This project uses [Semantic Versioning](http://semver.org/) for versioning. Pre releases for major versions use the previous version with three nines and pre-release version. For example pre-release for `3.3.0` would be `3.2.9993` for pre-release 3. And pre-release 5 for `4.0.0` would be `3.999.9995`.
+This project uses [Semantic Versioning](http://semver.org/) for versioning. Pre releases for major versions use the previous version with three nines and pre-release version. For example pre-release for `3.3.0` would be `3.2.9993` for pre-release 3. And pre-release 5 for `4.0.0` would be `3.4.9995` if the last stable version is `3.4.x`.
 
 1. Make sure `gradle check` succeeds.
 2. Copy `data_cache.xml` from `%appdata%\LiSoft\LSML` to `src\main\resources` and edit the version number at the top of the file to match the version you are building.
