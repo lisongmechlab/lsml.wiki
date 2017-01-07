@@ -19,6 +19,6 @@
  * [Build Environment](Build-Environment)
  * [Release Labels](Labeling)
  * [Release Cycle](Dev-Release-Cycle)
- * [Building a Release](Dev-Building)
+ * [Building a Release](Building-a-Release)
  * [Maths](Dev-Maths)
 * [Legal & License](Legal)
