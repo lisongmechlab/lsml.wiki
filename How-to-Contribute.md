@@ -11,11 +11,12 @@ To be able to build and contribute to LSML you will need:
 * JDK 8u77 or later
 * A Git client of your choice
 * [Eclipse](https://eclipse.org/) as it has integrated Gradle support. Get "Eclipse Java" not the "Java EE" (enterprise edition) package.
+* The "e(fx)clipse" plugin to Eclipse (install it from the marketplace in Eclipse `Help -> Eclipse Marketplace` and search). Otherwise you will get a bazillion "java problems" when you import the project. It also adds some smart features for working with FXML files.
 
 Technically you can use any IDE and/or stand alone Gradle client as long as the code submitted passes the checklist further down. Note that LSML has compiler settings and formatting rules in the repository for Eclipse which you will have to replicate in whatever IDE you choose to use if you don't use Eclipse.
 
 # Other useful software
-* [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files.
+* [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files. I really recommend this if you're going to fidget with the UI.
 * [ScenicView](http://fxexperience.com/scenic-view/) Inspect the node structure and CSS classes of any running JavaFX application.
 * [WixToolset](http://wixtoolset.org/) Needed only if you plan on building installers. 
 
