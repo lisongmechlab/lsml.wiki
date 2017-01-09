@@ -14,7 +14,7 @@
  * [Adding custom mechs](Custom-Mechs)
  * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
- * [How To Contribute](HowToContribute)
+ * [How To Contribute](How-to-Contribute)
  * [Application Architecture](Architecture)
  * [Building a Release](Building-a-Release)
  * [Maths](Dev-Maths)
