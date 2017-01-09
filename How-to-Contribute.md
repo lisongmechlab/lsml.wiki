@@ -51,7 +51,7 @@ https://help.github.com/categories/collaborating-with-issues-and-pull-requests/
 * Are there unit tests that cover all new or changed behaviours (except UI)?
 * Are all files encoded using UTF-8? 
 * Does `gradle check` complete without errors?
-* Does the code compile cleanly without warnings (except `@Deprecated`) using compiler settings in `.settings/org.eclipse.jdt.core.prefs`? 
+* Does the code compile cleanly without warnings (except `@Deprecated`) using compiler settings in `.settings/org.eclipse.jdt.core.prefs`? If you're using Eclipse it should read them automatically when you import the project, if the file got overwritten during the import, restore it from the repository. If you're using some other IDE you need to open the file in a text editor and figure out the matching settings in your IDE.
 * Does the code adhere to the [SOLID principles](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)).
 * Does the code actually fix the issue?
 * Does the patch apply cleanly to the `HEAD` of `develop` on the main repository?
