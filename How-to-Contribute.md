@@ -8,7 +8,7 @@ In general I'm happy to accept patches that are well written, have accompanying 
 # Required software
 To be able to build and contribute to LSML you will need:
 
-* JDK 8u77 or later
+* JDK 8u121 or later
 * A Git client of your choice
 * [Eclipse](https://eclipse.org/) as it has integrated Gradle support. Get "Eclipse Java" not the "Java EE" (enterprise edition) package.
 * The "e(fx)clipse" plugin to Eclipse (install it from the marketplace in Eclipse `Help -> Eclipse Marketplace` and search). Otherwise you will get a bazillion "java problems" when you import the project. It also adds some smart features for working with FXML files.
