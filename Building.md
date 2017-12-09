@@ -6,7 +6,7 @@ Make sure that you can build and run via Gradle:
 `./gradlew run` or `gradlew.bat` if you're using Windows CMD.
 
 If that didn't work, make sure that you:
-* Have a recent JDK installed (8u151 or later)
+* Have a recent JDK installed (9.0.1 or later due to incompatibility with Dagger2, APT and Eclipse)
 * Have setup your `JAVA_HOME` variable
 * Have `java` and `javac` on your `PATH`
 
