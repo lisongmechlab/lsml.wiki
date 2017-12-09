@@ -10,12 +10,20 @@ If that didn't work, make sure that you:
 * Have setup your `JAVA_HOME` variable
 * Have `java` and `javac` on your `PATH`
 
-Install Eclipse Oxygen or later and add the following plugins:
-* e(fx)clipse 
-* MoreUnit
-* EclEmma (JaCoCo)
-* FindBugs (http://findbugs.cs.umd.edu/eclipse)
-* BuildShip
+Then create some necessary eclipse project files with 
+
+`./gradlew eclipse`
+
+Make sure that it says `:eclipseJdtApt` in the output, otherwise running from eclipse won't work.
+
+Install Eclipse Oxygen (september release) or later and add the following plugins:
+* EclEmma (Should be bundled with Eclipse now-a-days) 
+* FindBugs (Update site: http://findbugs.cs.umd.edu/eclipse)
+* Buildship 2.2 or later because Java 9 support (http://download.eclipse.org/buildship/updates/e47/milestones/2.x)
+
+
+* e(fx)clipse (optional but helpful)
+* MoreUnit 
 
 Open up Eclipse and do the following:
 1. `Import Project...`
