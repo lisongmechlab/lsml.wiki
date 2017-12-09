@@ -1,43 +1,61 @@
-Clone the sources:
-`git clone`
+# Get the sources
+Clone the sources, if you have a github fork substitute the address below:
 
-Make sure that you can build and run via Gradle:
+> `git clone https://github.com/EmilyBjoerk/lsml.git`
 
-`./gradlew run` or `gradlew.bat` if you're using Windows CMD.
+# Make sure Gradle can run and build
+Before getting Eclipse to be nice to us, lets make sure that Gradle can build and run.
 
-If that didn't work, make sure that you:
-* Have a recent JDK installed (9.0.1 or later due to incompatibility with Dagger2, APT and Eclipse)
-* Have setup your `JAVA_HOME` variable
+> `./gradlew run`
+
+If you are using Windows Command Prompt (cmd.exe), use `gradlew.bat` everywhere instead of `./gradlew`.
+
+**If that didn't work, make sure that you:**
+* Have a recent JDK installed, minimum 9.0.1
+* Have set your `JAVA_HOME` variable
 * Have `java` and `javac` on your `PATH`
 
-Then create some necessary eclipse project files with 
+# Setup Eclipse
+You need to have at least Eclipse Oxygen (September release). 
 
-`./gradlew eclipse`
+Open:
+> Window > Preferences > General > Editors > Text Editors 
 
-Make sure that it says `:eclipseJdtApt` in the output, otherwise running from eclipse won't work.
+and make sure that the default encoding is `UTF-8`. If you want, you can add the `eclipse/dictionary` file as a user defined dictionary to get rid of some angry red squiggles. Make sure that the platform dictionary is set to `English (United Kingdom)` as LSML uses the Queens English. 
 
-Install Eclipse Oxygen (september release) or later and add the following plugins:
-* EclEmma (Should be bundled with Eclipse now-a-days) 
-* FindBugs (Update site: http://findbugs.cs.umd.edu/eclipse)
-* Buildship 2.2 or later because Java 9 support (http://download.eclipse.org/buildship/updates/e47/milestones/2.x)
+Make sure that the `Buildship` plug is installed and has **at least version 2.2**. *Earlier versions don't work with Java 9.* If a too old version is installed you may have to manually install it by going to:
 
+> Help > Install New Software > Add.. 
 
+The enter `Buildship` as name and use the following URL `http://download.eclipse.org/buildship/updates/e47/milestones/2.x` and proceed to install the plugin. 
+
+**Optional but useful plugins**
+
+* EclEmma
+    * Code coverage for unit tests. Should be installed by default on recent Eclipse versions.
+* FindBugs
+    * User interface for dealing with static analysis results from `./gradlew check`. You can just open the results in your browser but it's not as nice. Install from update site: http://findbugs.cs.umd.edu/eclipse.
 * e(fx)clipse (optional but helpful)
-* MoreUnit 
+    * Adds extra integration to Eclipse for working with JavaFX files. Found in the market place.
+* MoreUnit
+    * Allows quick jumping to tests and annotates package list to quickly display which classes have tests. Found in the market place.
 
-Open up Eclipse and do the following:
+# Import LSML into Eclipse
+Generate some of the necessary files for Eclipse to be able to run LSML:
+
+> `./gradlew eclipse`
+
+Make sure that it says `:eclipseJdtApt` in the output, otherwise running from Eclipse won't work.
+
+**Open up Eclipse and do the following:**
 1. `Import Project...`
-2. Select `Existing Gradle Project` and browse to LSML source you just cloned.
-3. Select to use the Gradle wrapper (should be default). 
-4. Click through until project is imported. 
+2. Select `Existing Gradle Project` and browse to LSML source you just cloned
+3. Select to use the Gradle wrapper (should be default).
+4. Click `Finish`
 5. Open project settings and make sure that:
 6. "Text file encoding" is "UTF-8".
 7. "New text file line delimiter" is "Unix".
 8. Under `Java Code Style > Clean Up" check `Enable project specific settings` and then `Import...` the `eclipse/cleanup.xml` file.
 9. Under `Java Code Style > Code Templates" check `Enable project specific settings` and then `Import...` the `eclipse/templates.xml` file.
 10. Under `Java Code Style > Formatter" check `Enable project specific settings` and then `Import...` the `eclipse/templates.xml` file.
-11. Under `Java Compiler > Annotation Processing" check `Enable project specific settings` and make sure `Enable annotation processin` is checked and that `Generated source directory` is set to `.apt_generated`.
-
-
- set the project dictionary to `eclipse/dictionary`. Please note that LSML uses British English!
-6. 
+11. Under `Java Compiler > Annotation Processing" check `Enable project specific settings` and make sure `Enable annotation processing` is checked and that `Generated source directory` is set to `.apt_generated` (these should be set already by running `./gradlew eclipse` above.
