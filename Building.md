@@ -1,5 +1,5 @@
 # Installing the JDK
-You need to install a Java Development Kit, specifically you will need at least version 9.0.1.
+You need to install the Oracle/Sun Java Development Kit, specifically you will need at least version 9.0.1. Sorry, but the open source ones typically don't come with JavaFX support and are thus not supported.
 
 Earlier versions have an issue with the combination of Dagger 2's annotation processing library, the latest Eclipse and Java < 9. 
 
