@@ -1,3 +1,10 @@
+# Installing the JDK
+You need to install a Java Development Kit, specifically you will need at least version 9.0.1.
+
+Earlier versions have an issue with the combination of Dagger 2's annotation processing library, the latest Eclipse and Java < 9. 
+
+Make sure that you setup your `JAVA_HOME` environment variable and that `java` and `javac` binaries are on your `PATH`.
+
 # Get the sources
 Clone the sources, if you have a github fork substitute the address below:
 
