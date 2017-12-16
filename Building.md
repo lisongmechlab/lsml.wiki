@@ -23,12 +23,15 @@ If you are using Windows Command Prompt (cmd.exe), use `gradlew.bat` everywhere 
 * Have `java` and `javac` on your `PATH`
 
 # Setup Eclipse
-You need to have at least Eclipse Oxygen (September release). 
+You need to have at least Eclipse 4.7.2. At the time of writing [RC2 is the latest release](https://www.eclipse.org/downloads/packages/release/Oxygen/)). 
 
-Open:
-> Window > Preferences > General > Editors > Text Editors 
+Go to `Window -> Preferences`, then under:
+> General > Workspace 
+Set the `Text file encoding` to `UTF-8`. You may want to set the new text file line delimiter to Unix, but git will auto convert for you so this is not strictly necessary. 
 
-and make sure that the default encoding is `UTF-8`. If you want, you can add the `eclipse/dictionary` file as a user defined dictionary to get rid of some angry red squiggles. Make sure that the platform dictionary is set to `English (United Kingdom)` as LSML uses the Queens English. 
+**(Optional)** Under: 
+> General > Editors > Text Editors 
+Set your platform dictionary to `English (United Kingdom)` as LSML uses the British English and you will see angry red squiggles everywhere and will also make your pull requests go through review smoother. If you want, you can add the `eclipse/dictionary` file as a user defined dictionary to get rid of some angry red squiggles, make sure that the encoding for the dictionary is set to UTF-8.
 
 Make sure that the `Buildship` plug is installed and has **at least version 2.2**. *Earlier versions don't work with Java 9.* If a too old version is installed you may have to manually install it by going to:
 
