@@ -70,8 +70,10 @@ Make sure that it says `:eclipseJdtApt` in the output, otherwise running from Ec
 8. Under `Java Code Style > Clean Up` check `Enable project specific settings` and then `Import...` the `eclipse/cleanup.xml` file.
 9. Under `Java Code Style > Code Templates` check `Enable project specific settings` and then `Import...` the `eclipse/templates.xml` file.
 10. Under `Java Code Style > Formatter` check `Enable project specific settings` and then `Import...` the `eclipse/formatter.xml` file.
-11. Under `Java Compiler > Annotation Processing` check `Enable project specific settings` and make sure `Enable annotation processing` is checked and that `Generated source directory` is set to `.apt_generated` (these should be set already by running `./gradlew eclipse` above.
-12. Under `Java Build Path` on the `Source` tab under `lsml/.apt_generated` set `Ignore optional compile problems:` to `Yes` by clicking on `Toggle`. This removes a bunch of useless warnings from generated code.
-13. (If you installed SpotBugs plugin) Under `SpotBugs` on `Filter files` add `findbugsExclude.xml` to `Exclude filter files`.
+11. Under `Java Code Style` check `Enable project specific settings` and then make sure `Parameters` has `a` as a `prefix`.
+12. Under `Java Compiler > Annotation Processing` check `Enable project specific settings` and make sure `Enable annotation processing` is checked and that `Generated source directory` is set to `.apt_generated` (these should be set already by running `./gradlew eclipse` above.
+13. Under `Java Build Path` on the `Source` tab under `lsml/.apt_generated` set `Ignore optional compile problems:` to `Yes` by clicking on `Toggle`. This removes a bunch of useless warnings from generated code.
+14. (If you installed SpotBugs plugin) Under `SpotBugs` on `Filter files` add `findbugsExclude.xml` to `Exclude filter files`.
+15. (Optional) Under `Java Editor > Save Actions` enable project specific settings and set it up to: `Format Edited Lines`, `Organize imports` and under `Additional actions` configure: `Convert control statement bodies to block`, `Convert for loops to enhanced 'for' loops`, `Add final modifier to private fields`, `Add final modifier to local variables`, `Use lambda where possible`.
 # Done!
 Now you should be able to in the package explorer on the left go to `src/main/java/org/lisoft/lsml/view_fx/` and right click on `LiSongMechlab.java` and select `Run as > Java Application`. If everything went well, LSML should start up. 
