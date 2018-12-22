@@ -82,6 +82,6 @@ This means that one firing cycle is: `rampUpTime + jamRampUpTime + jamRampDownTi
 Giving an effective rate of fire of: `RoF * jamRampUpTime / (rampUpTime + jamRampUpTime + jamRampDownTime)`
 
 ### Strategy: Never Jam Pulsed
-This strategy is similar to "Never Jam" but assuming that `jamRampDownTime` starts when the player releases the trigger and ticks down during the firing ramp down grace period. That means for each `RampDownDelay` seconds, you can shoot for `RampDownDelay * jamRampUpTime / jamRampDownTime` seconds. 
+This strategy is similar to "Never Jam" but assuming that `jamRampDownTime` starts when the player releases the trigger and ticks down during the firing ramp down grace period. That means for each `RampDownDelay` seconds you cool down, you can shoot for `RampDownDelay * jamRampUpTime / jamRampDownTime` seconds. I.e. every 
 
 The above then gives an effective expected rate of fire of `RoF * jamRampUpTime / jamRampDownTime` which is strictly better than "Never Jam" under the assumption that jam ramp down starts the second you let go of the trigger and you use a fire control system to perfectly pulse the trigger with the correct period and duty cycle. Not practical for "purely human" players. 
