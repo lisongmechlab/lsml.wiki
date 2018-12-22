@@ -93,4 +93,20 @@ I don't think this strategy is possible (any more) as I think that the jam ramp 
 
 This gives a total period of: `RampDownDelay * (1 + jamRampUpTime / jamRampDownTime)` seconds and `RoF * RampDownDelay * jamRampUpTime / jamRampDownTime` shots fired. Which results in an effective rate of fire of: `RoF * jamRampUpTime / (jamRampDownTime + jamRampUpTime)`.
 
-However, I think this strategy is not possible and even if it was it would require using a FCS software which we don't want to assume every one has.
+However, I think this strategy is not possible and even if it was it would require using a FCS software which we don't want to assume every one has. However it would be significantly higher than the normal Never Jam strategy.
+
+### Strategy: Shoot Until Jammed
+Exactly what it says on the tin.
+
+The firing period will be `jamRampUpTime + expectedNonJammedTime + max(RampDownDelay + jamRampDownTime, JammedTime)` and the number of shots fired will be `RoF * (jamRampUpTime - rampUpTime + expectedNonJammedTime)` giving a total effective rate of fire of: 
+
+`RoF * (jamRampUpTime - rampUpTime + expectedNonJammedTime) / (jamRampUpTime + expectedNonJammedTime + max(RampDownDelay + jamRampDownTime, JammedTime))`
+
+Comparint to the effective RoF of Never Jam: 
+
+`RoF * (jamRampUpTime - rampUpTime) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`.
+
+=> `RoF * (jamRampUpTime - rampUpTime + expectedNonJammedTime) / (jamRampUpTime + expectedNonJammedTime + max(RampDownDelay + jamRampDownTime, JammedTime)) >= RoF * (jamRampUpTime - rampUpTime) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`
+
+`expectedNonJammedTime >= 
+(jamRampUpTime - rampUpTime)*(expectedNonJammedTime - JamRampDownTime - RampDownDelay + max(RampDownDelay + jamRampDownTime, JammedTime)) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`
