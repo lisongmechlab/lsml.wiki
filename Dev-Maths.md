@@ -72,3 +72,11 @@ RampDownDelay="0.3"
 JammingChance="0.037" 
 JammedTime="10"
 ````
+
+Before we can analyse the expected rate of fire we need to decide on which strategy to use for dealing with jam probability. 
+
+### Strategy: Never Jam 1
+The strategy is to never jam by waiting out the full jam ramp down until and then firing until the jam bar fills up. 
+This means that one firing cycle is: `rampUpTime + jamRampUpTime + jamRampDownTime` and `RoF*jamRampUpTime` bullets will be fired. This assumes `jamRampDownTime` >= `rampDownTime`.
+
+Giving an effective rate of fire of: `RoF * jamRampUpTime / (rampUpTime + jamRampUpTime + jamRampDownTime)`
