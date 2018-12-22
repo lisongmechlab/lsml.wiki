@@ -55,3 +55,20 @@ X = (angle - 0) / spread  ~ N(0,1)
 Where CDF is the Cummulative Distribution Function for 
 standard normal distribution: N(0,1).
 ````
+
+## Rotary AC
+The RAC has two wind up/down mechanics, one for the bullets them selves and one for the "jam bar". It also has a spread which is computed the same way as other ballistic bullet spreads.
+
+When you first hold down the trigger, the weapon starts to ramp up. Once ramp up completes bullets are fired and the jam bar starts ramping up immediately. Once the jam bar ramps up fully, each round has a chance to jam the weapon. If the weapon did not yet jam, and the player releases the trigger, then there is a grace period before the ramp down begins during which the user can start shooting immediately without a ramp up. As soon as the grace period expires the ramp down begins. If the user pulls the trigger during the ramp down, then a partial ramp up is needed based on a linear fraction of how "ramped down" the weapon is. Also when the user releases the trigger, the jam bar starts a ramp down which is not necessarily the same length as the firing ramp down (unclear if this ramp down is affected by the grace period). If the weapon jams while the user is firing then the weapon will immediately start ramping down in addition to being unavailable for firing and ramp-up for the jam duration. 
+
+Attributes (RAC/2):
+
+````
+rampUpTime="0.75" 
+rampDownTime="2.0" 
+jamRampUpTime="8.0" 
+jamRampDownTime="10.0" 
+RampDownDelay="0.3" 
+JammingChance="0.037" 
+JammedTime="10"
+````
