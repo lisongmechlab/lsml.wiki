@@ -102,11 +102,10 @@ The firing period will be `jamRampUpTime + expectedNonJammedTime + max(RampDownD
 
 `RoF * (jamRampUpTime - rampUpTime + expectedNonJammedTime) / (jamRampUpTime + expectedNonJammedTime + max(RampDownDelay + jamRampDownTime, JammedTime))`
 
-Comparint to the effective RoF of Never Jam: 
+Comparing to the effective RoF of Never Jam: 
 
 `RoF * (jamRampUpTime - rampUpTime) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`.
 
 => `RoF * (jamRampUpTime - rampUpTime + expectedNonJammedTime) / (jamRampUpTime + expectedNonJammedTime + max(RampDownDelay + jamRampDownTime, JammedTime)) >= RoF * (jamRampUpTime - rampUpTime) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`
 
-`expectedNonJammedTime >= 
-(jamRampUpTime - rampUpTime)*(expectedNonJammedTime - JamRampDownTime - RampDownDelay + max(RampDownDelay + jamRampDownTime, JammedTime)) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`
+`expectedNonJammedTime >= ((jamRampUpTime - rampUpTime) * (max(RampDownDelay + jamRampDownTime, JammedTime) - RampDownDelay - jamRampDownTime)) / (RampDownDelay + jamRampDownTime + rampUpTime)`
