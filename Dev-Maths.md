@@ -102,6 +102,10 @@ The firing period will be `jamRampUpTime + expectedNonJammedTime + max(RampDownD
 
 `RoF * (jamRampUpTime - rampUpTime + expectedNonJammedTime) / (jamRampUpTime + expectedNonJammedTime + max(RampDownDelay + jamRampDownTime, JammedTime))`
 
+The shots during red line jam bar individually have `JammingChance` chance of jamming, thus the probability of jamming after firing exactly `k` shots is `(1 - JammingChance)^(k) * JammingChance`.
+
+So we have: `expectedShots = sum(k=0, inf, k*(1 - JammingChance)^(k) * JammingChance)` and thus `expectedNonJamedTime = expectedShots / RoF`.
+
 Comparing to the effective RoF of Never Jam: 
 
 `RoF * (jamRampUpTime - rampUpTime) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`.
