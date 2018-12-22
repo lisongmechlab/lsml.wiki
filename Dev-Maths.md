@@ -59,7 +59,13 @@ standard normal distribution: N(0,1).
 ## Rotary AC
 The RAC has two wind up/down mechanics, one for the bullets them selves and one for the "jam bar". It also has a spread which is computed the same way as other ballistic bullet spreads.
 
-When you first hold down the trigger, the weapon starts to ramp up. Once ramp up completes bullets are fired and the jam bar starts ramping up immediately. Once the jam bar ramps up fully, each round has a chance to jam the weapon. If the weapon did not yet jam, and the player releases the trigger, then there is a grace period before the ramp down begins during which the user can start shooting immediately without a ramp up. As soon as the grace period expires the ramp down begins. If the user pulls the trigger during the ramp down, then a partial ramp up is needed based on a linear fraction of how "ramped down" the weapon is. Also when the user releases the trigger, the jam bar starts a ramp down which is not necessarily the same length as the firing ramp down (unclear if this ramp down is affected by the grace period). If the weapon jams while the user is firing then the weapon will immediately start ramping down in addition to being unavailable for firing and ramp-up for the jam duration. 
+When the trigger is first pulled, then the weapon ramp up and jam bar ramp up start simultaneously. Once the weapon ramp is complete projectiles start to be fired. Once the jam bar ramps up fully, each round has a chance to jam the weapon.
+
+When the trigger is released, a grace period of `RampDownDelay` seconds starts, after which the weapon ramp down starts. If during the grace period the trigger is pulled again then the weapon fires again and the grace period is reset. If during the ramp down, the trigger is pulled again, a partial ramp up based on linear portion that was already "ramped down" occurs.
+
+It is unclear if the jam bar ramp down begins on trigger release or after the grace period; However based on YouTube videos I've reviewed I think that the jam bar ramp down starts after the grace period. This is sensible as otherwise one could game the system by letting the jam bar recover briefly during the grace period and then shoot again without jam chance and ramp up, essentially trading a low percentage peak dps drop for immunity to jam chance but only doable with FCS software essentially giving those players a significant, unfair advantage.
+
+If the weapon jams, then the weapon is unavailable for `JammedTime` during which time the grace period and jam and weapon ramp downs will proceed as if the trigger was forcefully released. 
 
 Attributes (RAC/2):
 
@@ -77,11 +83,14 @@ Before we can analyse the expected rate of fire we need to decide on which strat
 
 ### Strategy: Never Jam
 The strategy is to never jam by waiting out the full jam ramp down until and then firing until the jam bar fills up. 
-This means that one firing cycle is: `rampUpTime + jamRampUpTime + jamRampDownTime` and `RoF*jamRampUpTime` bullets will be fired. This assumes `jamRampDownTime` >= `rampDownTime`.
 
-Giving an effective rate of fire of: `RoF * jamRampUpTime / (rampUpTime + jamRampUpTime + jamRampDownTime)`
+This means that `RoF * (jamRampUpTime - rampUpTime)` shots will be fired during a period of `jamRampUpTime + RampDownDelay + jamRampDownTime`. This assumes `jamRampDownTime >= rampDownTime` and `jamRampUpTime >= rampUpTime` which is reasonable (otherwise the weapon would be mostly useless) and true for all RAC weapons at the point of writing. 
+
+Giving an effective rate of fire of: `RoF * (jamRampUpTime - rampUpTime) / (jamRampUpTime + RampDownDelay + jamRampDownTime)`.
 
 ### Strategy: Never Jam Pulsed
-This strategy is similar to "Never Jam" but assuming that `jamRampDownTime` starts when the player releases the trigger and ticks down during the firing ramp down grace period. That means for each `RampDownDelay` seconds you cool down, you can shoot for `RampDownDelay * jamRampUpTime / jamRampDownTime` seconds. I.e. every 
+I don't think this strategy is possible (any more) as I think that the jam ramp down starts after the grace period. But if it the jam ramps down during the grace period one can pulse the trigger so that jam bar never red-lines but the weapon ramp down is never started. So the during the `RampDownDelay` seconds grace period the jam bar will recover `RampDownDelay/jamRampDownTime`% which allows us to shoot for `RampDownDelay * jamRampUpTime / jamRampDownTime` seconds. 
 
-The above then gives an effective expected rate of fire of `RoF * jamRampUpTime / jamRampDownTime` which is strictly better than "Never Jam" under the assumption that jam ramp down starts the second you let go of the trigger and you use a fire control system to perfectly pulse the trigger with the correct period and duty cycle. Not practical for "purely human" players. 
+This gives a total period of: `RampDownDelay * (1 + jamRampUpTime / jamRampDownTime)` seconds and `RoF * RampDownDelay * jamRampUpTime / jamRampDownTime` shots fired. Which results in an effective rate of fire of: `RoF * jamRampUpTime / (jamRampDownTime + jamRampUpTime)`.
+
+However, I think this strategy is not possible and even if it was it would require using a FCS software which we don't want to assume every one has.
