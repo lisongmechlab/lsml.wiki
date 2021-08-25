@@ -19,6 +19,11 @@ LSML computes many different statistics and a fairly large amount of jargon is u
 # Calculation of DPS
 LSML uses firing period internally (See [Cooldowns vs Firing Period](Cooldowns)). On the weapon reference page on the main menu LSML reports both the rFP, eFP and rDPS and eDPS respectively. In general you should focus on the eDPS and eFP values as these are what you should expect to actually get in-game. They include double fire, weapon jams etc simulating as closely as possible what you should get on average over many games. The rDPS and rFP values are what you might get if you're lucky with jams.
 
+**Unless otherwise stated all DPS values reported in the UI are effective DPS!**
+
+## Sustained DPS
+LSML computes sustained DPS differently to other tools. Instead of adding the DPS of all weapons together and multiplying by your heat efficiency to get an estimate, LSML computes the most effective combination of weapons to use and uses those to achieve as high sustained DPS as possible. The individual contribution of each weapon to the damage total can be seen in graphs on the `Weapon lab` view on your loadout.
+
 ## Range
 Whenever LSML reports an alpha, burs or DPS number for a loadout, it's always given at a specified range. For individual weapons this is always at the optimal range of the weapon. For loadouts, LSML will calculate the optimal range and report values at this range, unless you select a specific range from the drop-down. At all times the range is shown next to the damage value in parenthesis. 
 
