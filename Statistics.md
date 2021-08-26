@@ -1,26 +1,43 @@
-One of the goals of LSML is to provide you with the numbers that you need. To this end LSML does a lot of statistical modeling for various aspects of the game. Some of which will be described here.
+The aim of LSML is to make you perform better in game by giving you qualitative information that you can base your play around. This means that LSML will deviate from status quo, and the in-game Mechlab where warranted to provide you with better information or more ergonomic mech building (I'm looking at you PGI!).
 
-## Quirks & Modifiers
-MWO has many items, modules and skills that affect the loadout. Not to mention that the chassis may have quirks as well. All of these item modifiers and quirks will affect all stats on the loadout. 
+# Damage Metrics
+LSML provides three types of damage metrics which are all conditioned on range: Alpha Strike, Burst and DPS.
 
-## Ultra-AC Type Weapons
-Most conventional mechlabs show the same DPS for the U-AC/5 and AC/5 although they do differ is the former is double fired. LSML assumes that players equip U-AC type weapons with the intent of double firing them. As such all DPS and burst damage numbers are calculated as the statistical average DPS and burst.
-
-## LB-X Type Weapons
-The LB-X type weapons have long range on paper but due to the spread of the projectiles the effective range in practice is much shorter. LSML assumes that the target is roughly the size of an atlas upper body and calculates the statistical average damage the LB-X type weapons will do due to spread.
+## Alpha Strike
+This metric models the amount of damage you're expected to be able to do in a surprise situation. I.e. you have a very short time to react and apply damage on target. This is useful for, among others, "pop-tarting", "hill-humping", and "turning around the corner face first into an atlas". In particular RAC type weapons do not affect alpha strike by a lot because of their spin-up time. Gauss is included as the charge time is short, and lasers are included because a player is expected to successfully apply at least a large fraction of the burn on the target before disengaging.
 
 ## Burst Damage
-LSML allows you to select the time that you expect an encounter to last. Using this time window LSML will then calculate the total burst damage that can be dealt in this limited time window. This is useful for hit-and-run type of loadouts, or to simply see how much damage that you can churn out before overheating (just set the encounter time to the same time as "time to overheat").
+This metric models the amount of expected damage in a predefined time window, assuming you are prepared and entering into a short skirmish. It ignores heat and assumes that you have primed any RAC type weapons by spinning up the gun with perfect timing before engaging. The damage is modelled by simulation, so if for example a weapon does 10 damage with 5 seconds between shots, a burst time of 4.9 seconds gives 10 damage, and a burst time of 5.1 gives 20 damage.
 
-Note that burst damage is calculated through a statistical simulation. Some times adding a cool down module or enabling fast fire will not affect the burst damage. This is because the module or fast fire doesn't reduce the cooldown enough to get in one more shot in the limited time window that is being simulated. And this is correct behavior.
-
-### For example:
-If you only have 5 seconds to shoot and the weapons take 10 seconds to reload, you're only going to be able to shoot once. If a cool down module reduces the cool down to 7 seconds, you can still only shoot once in a 5 second window. So, even though your DPS has gone up by a factor of 30% the burst damage for a 5 second window hasn't changed, but if the window size would have been longer, say 8 seconds, then the burst damage would have been affected.
+Note that because of the simulated nature, fast fire quirks etc might not impact the burst damage if it doesn't mean another shot can be taken in the time window. For example if you only have 5 seconds to shoot and the weapons take 10 seconds to reload, you're only going to be able to shoot once. If a cool down module reduces the cool down to 7 seconds, you can still only shoot once in a 5 second window. So, even though your DPS has gone up by a factor of 30% the burst damage for a 5 second window hasn't changed, but if the window size would have been longer, say 8 seconds, then the burst damage would have been affected.
 
 ## Sustained DPS
-The sustained DPS value is a bit higher than on for example Smurfy's. Other mechlabs typically calculate the sustained DPS assuming that the pilot fires everything they've got all the time. This is rarely the case for a skilled pilot. So LSML assumes that the pilot will always prioritize the most heat effective weapons for the current range and is able to fire their weapons in a fashion that does not cause ghost heat.
+This metric assumes a heat saturated engagement. Long fights, hot maps etc where you're up against the heat cap constantly. It assumes that you will prioritize the most heat effective weapons first (damage per heat, DPH) and fire them in a way to not trigger ghost heat (staggered firing).
 
-## Critical Hits
+## Maximum DPS
+The maximum possible DPS if heat is not a concern (starting cold, using cool-shots, standing in water, etc).
+
+# Expected vs Raw Damage
+LSML sometimes qualifies damage numbers with "expected" (e) or "raw" (r). Expected damage is the statistically expected average damage over many games, this includes weapon jams, double fire, spin-up, etc. Raw metrics do not include jam probability and double fire. See for example eDPS and rDPS in the mechlab.
+
+In general you should focus on the expected damage numbers as these give you the most realistic view of the expected performance. Unless otherwise stated, all values in LSML are reported as expected values. The "raw" values represent what you might get if you get lucky.
+
+# Range
+Whenever LSML reports a damage number for a loadout, it's always given at a specified range. For individual weapons this is always at the optimal range of the weapon. For loadouts, LSML will calculate the optimal range and report values at this range, unless you select a specific range from the drop-down. At all times the range is shown next to the damage value in parenthesis. 
+
+# Weapon spread
+In order to correctly compute the expected weapon damage at a specific range for weapons with spread (LB-X, SRM, etc), LSML assumes that you're shooting at a circular target with a radius of 6 m. This equates to approximately the [front profile of a CN-9 Centurion](http://mwomercs.com/forums/topic/168452-size-of-battlemechsmeters-or-bananas/page__view__findpost__p__3655220), in other words as long as your target is about the size of a CN-9 front profile or larger and you aim true, the damage numbers should be accurate.
+
+# Quirks & Modifiers
+MWO has many items, modules and skills that affect the loadout. Not to mention that the chassis may have quirks as well. All of these item modifiers and quirks will affect all stats on the loadout. 
+
+# Ultra-AC Type Weapons
+Most conventional mechlabs show the same DPS for the U-AC/5 and AC/5 although they do differ is the former is double fired. LSML assumes that players equip U-AC type weapons with the intent of double firing them. As such all DPS and burst damage numbers are calculated as the statistical average DPS and burst when double firing, accounting for the jam chance.
+
+# RAC Type Weapons
+When computing burst damage LSML assumes that the weapon is spun up with perfect timing prior to starting the burst. After that it's assumed that the player holds down the trigger until the burst ends. LSLM computes the statistically expected average DPS, including jam time, jam free time after a jam, weapon ramp up after a jam, etc.
+
+# Critical Hits
 When the armor is stripped of an component, the equipment in that component may be destroyed by critical hits. If you hold the mouse cursor over an equipped item on a loadout, then a tooltip will show some statistical facts about the item in relation to critical hits.
 
 * Critical Hit %
