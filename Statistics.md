@@ -37,8 +37,11 @@ Most conventional mechlabs show the same DPS for the U-AC/5 and AC/5 although th
 # RAC Type Weapons
 When computing burst damage LSML assumes that the weapon is spun up with perfect timing prior to starting the burst. After that it's assumed that the player holds down the trigger until the burst ends. LSLM computes the statistically expected average DPS, including jam time, jam free time after a jam, weapon ramp up after a jam, etc.
 
+# Heat
+LSML takes into account heat from the map, and the engine assuming your moving at 100% throttle all the time. Heat from weapons is statistically modelled in a way that is consistent with the damage metrics that the heat accompanies.
+
 # Critical Hits
-When the armor is stripped of an component, the equipment in that component may be destroyed by critical hits. If you hold the mouse cursor over an equipped item on a loadout, then a tooltip will show some statistical facts about the item in relation to critical hits.
+When the armour is stripped of an component, the equipment in that component may be destroyed by critical hits. If you hold the mouse cursor over an equipped item on a loadout, then a tooltip will show some statistical facts about the item in relation to critical hits.
 
 * Critical Hit %
  * The probability that any shot on the component will deal damage to this item. If the weapon dealing the damage has a higher damage than the item's HP, then the item will be destroyed and become unusable and possible explode (ammo + gauss rifle) causing damage to you.
