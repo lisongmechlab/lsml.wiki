@@ -3,7 +3,7 @@
 * [Screenshots](Screenshots)
 * User Manual
   * [Getting Started](Getting-Started)
-  * [Cooldowns](Cooldowns)
+  * [Cooldowns VS Firing Period](Cooldowns)
   * [Garage](Garage)
   * [Loadout](Loadout)
   * [Automatic Armor Distribution](Automatic-Armor-Distribution)
