@@ -1,5 +1,5 @@
 **Q: LSML stopped working after the patch, what do I do?**
-A: Please keep calm and wait a few hours, most likely I already know about it and I'm working feverishly to get a patch out. Just sit tight.
+A: Search the [issue tracker](https://github.com/EmilyBjoerk/lsml/issues) to see if someone has already reported the issue. If not, file a new bug.
 
 **Q: I accidentally selected the public test install and now LSML won't start!**
 A: Just remove the settings file and try again, it is located  here: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml` on Windows 7 (Vista/XP should be somewhere similar), and here: `~/.lsml.xml` on Linux.
@@ -11,10 +11,10 @@ A: Smurfy calculates their sustained DPS assuming that you fire all weapons as o
 A: Upon closing a 'mech the program will ask if you want to add it to your garage. Answer yes if you want to keep the loadout. All mechs in your garage are automatically saved when you close the program or when you click "Garage->Save".
 
 **Q: Will you make an android phone/table port?**  
-A: Yes, it’s planned but still a ways off.
+A: No. I don't have time to do this.
 
 **Q: Will you make an iPhone port?**  
-A: No unfortunately I don’t own an iPhone and I’m not about to sell a kidney to get one…
+A: No. I don't have the ability to do this.
 
 **Q: I found a bug! What do I do nau?**  
 A: Please follow the steps here: [Reporting Issues](Reporting-Issues). Posting it in the issue tracker assures that I see the bug and that it will get prioritised and assigned to a future release.
@@ -32,7 +32,7 @@ A: Windows 8 is supported but a bug in the Java VM causes a registry write to fa
 A: Depends on your OS. On Linux/Mac: `~/.lsml.xml`. On Windows 7: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml`. On other Windows versions in similar locations.
 
 **Q: Can I donate to you?**  
-A: Yes you can. Please use Flattr: https://flattr.com/thing/2612780/Li-Song-Mechlab Unfortunately I cannot accept donations through PayPal as they have a tendency to freeze accounts that accept donations that are not a registered non-profit organization or a charitable cause. And no matter how I twist and turn it, I'm not a charitable cause...
+A: Yes you can on [Patreon](https://www.patreon.com/LSML). Unfortunately I cannot accept donations through PayPal as they have a tendency to freeze accounts that accept donations that are not a registered non-profit organization or a charitable cause. And no matter how I twist and turn it, I'm not a charitable cause...
 
 **Q: Why is my firewall asking to allow LSML to connect to the internet?**
-A: Most likely you're seeing the Java Update Checker trying to connect to the internet not LSML. LSML will only ever communicate over the internet to download from, or upload builds to http://mwo.smurfy-net.de on your explicit request. However, LSML will open a listening port on localhost (127.0.0.1) to be able to open LSML links in the current window (as opposed to opening a new window each time). This port cannot be used to receive or transmit data to the internet. But if you have your tinfoil cap on, you can disallow LSML to bind a port in your firewall and LSML will function as normal but you need to manually import links (Mech->Import on the menubar).
+A: Most likely you're seeing the Java Update Checker trying to connect to the internet not LSML. LSML will only ever communicate over the internet to download from, or upload builds to http://mwo.smurfy-net.de on your explicit request, or if you have allowed automatic checking for updates. LSML will open a listening port on localhost (127.0.0.1) to be able to open LSML links in the current window (as opposed to opening a new window each time). This port cannot be used to receive or transmit data to the internet. But if you have your tinfoil cap on, you can disallow LSML to bind a port in your firewall and LSML will function as normal but you need to manually import links (Mech->Import on the menubar).
