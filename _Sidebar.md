@@ -3,7 +3,6 @@
 * User Manual
   * [Cooldowns VS Firing Period](Cooldowns)
   * [Garage](Garage)
-  * [Loadout](Loadout)
   * [Automatic Armor Distribution](Automatic-Armor-Distribution)
   * [Smart Place](Smart-Place)
   * [Statistics](Statistics)
