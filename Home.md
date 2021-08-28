@@ -23,7 +23,7 @@ Install [Java 8](https://www.java.com/en/download/manual.jsp) (not 9 or above, i
 
 When starting the game for the first time, it will look for MWO installations. If your game is installed in a default location it will just use that, otherwise you will be prompted to browse to the game install or to let the program search for it(could take a while depending on how big your hard drives are), or you can just use the bundled (potentially old and out of date) game data files if you don't have a game install.
 
-Next you will be prompted to select a garage file. This file stores all your loadouts and is auto saved when you add new mechs and exit the program, no need to manually save.
+Next you will be prompted to select a [garage](Garage) file. This file stores all your loadouts and is auto saved when you add new mechs and exit the program, no need to manually save.
 
 ## Building your first 'Mech
 Click the big honkin' `New 'Mech` button up top to find a mech by criteria or just type the name of the 'Mech you want to build into the search bar and double click on a chassis you want to build. A new window opens up for the loadout.
@@ -38,7 +38,7 @@ You can also right click on equipment and ammo to fill the remaining space on th
 
 Review the damage and heat attributes on the panel to the right of the 'Mech and view the damage over range graphs by visiting the `Weapon Lab` up top on the menu. Consider changing the map under the heat section to see how the map heat affects your loadout. See how many "combat seconds" your ammo will give you in the armaments panel and decide if you need to adjust.
 
-Click `Loadout > Add to garage` to save it in your garage. The garage is saved automatically to the file you selected when starting the first time.
+Click `Loadout > Add to garage` to save it in your [garage](Garage). The garage is saved automatically to the file you selected when starting the first time.
 
 ## What is this critical hit info when I hover on an item?
 It shows a calculation of how likely it is that the item will survive after the armour is stripped.
