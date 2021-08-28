@@ -1,7 +1,6 @@
 * [Home](https://github.com/EmilyBjoerk/lsml/wiki)
 * [Screenshots](Screenshots)
 * User Manual
-  * [Getting Started](Getting-Started)
   * [Cooldowns VS Firing Period](Cooldowns)
   * [Garage](Garage)
   * [Loadout](Loadout)
