@@ -6,6 +6,11 @@ LSML provides three types of damage metrics which are all conditioned on range: 
 ## Alpha Strike
 This metric models the amount of damage you're expected to be able to do in a surprise situation. I.e. you have a very short time to react and apply damage on target. This is useful for, among others, "pop-tarting", "hill-humping", and "turning around the corner face first into an atlas". In particular RAC type weapons do not affect alpha strike by a lot because of their spin-up time. Gauss is included as the charge time is short, and lasers are included because a player is expected to successfully apply at least a large fraction of the burn on the target before disengaging.
 
+## Alpha Heat %
+This metric models the highest percentage of the mech's heat capacity that would be consumed during an alpha strike. In essence this metric can be used to answer the questions: "Will I overheat if I do an alpha strike" or "approximately how many alpha strikes can I do before overheating". The latter would be approximate because there's some amount of cooling happening during the cooldown between alphas.
+
+Please note that this is not as simple as taking the heat values of all weapons, adding them up and dividing by the heat capacity. Doing that would be incorrect for lasers for example as they produce heat continuously during the burn and the mech sinks heat during that time as well. For example it's completely possible that a laser only alpha strike produces an alpha heat of 0% if enough heat sinks are present. This may seem counter intuitive at first but it is correct. It answers both questions above as: "No", and "infinite".
+
 ## Burst Damage
 This metric models the amount of expected damage in a predefined time window, assuming you are prepared and entering into a short skirmish. It ignores heat and assumes that you have primed any RAC type weapons by spinning up the gun with perfect timing before engaging. The damage is modelled by simulation, so if for example a weapon does 10 damage with 5 seconds between shots, a burst time of 4.9 seconds gives 10 damage, and a burst time of 5.1 gives 20 damage.
 
