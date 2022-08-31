@@ -13,4 +13,4 @@ This project uses [Semantic Versioning](http://semver.org/) for versioning. Pre 
 1. Upload to github and post to mwomercs forums and facebook.
 
 ## Do not commit a `data_cache.xml` with a version number other than `(develop)` to the repository!
-The Travis CI server doesn't have a MWO install (obviously...) and thus is reliant on the data cache being present. And to run from the data cache the version number must match what the CI server is running and this will always be `(develop)`. 
+The automated CI servers doen't have an MWO install (obviously...) and thus are reliant on the data cache being present. And to run from the data cache the version number must match what the CI server is running and this will always be `(develop)`. 
