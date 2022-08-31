@@ -37,4 +37,9 @@ Make sure that you can build and run LSML from the IDE. The class to launch is: 
 
 Congratulations! You're all done to start developing. Hope on over to [Contributing](Contributing) to create your first fix!
 
+# Other useful software
+* [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files. I really recommend this if you're going to fidget with the UI.
+* [ScenicView](http://fxexperience.com/scenic-view/) Inspect the node structure and CSS classes of any running JavaFX application.
+* [WixToolset](http://wixtoolset.org/) Needed only if you plan on building installers. 
+
 [^1]: LSML uses JavaFX which is not bundled with other JDKs than oracle. There's a free standing JavaFX dependency, but that requires Java 11+, and LSML is prevented from upgrading by dependencies that don't play nice with Java 9+.
