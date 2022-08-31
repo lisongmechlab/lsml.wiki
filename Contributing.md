@@ -6,11 +6,6 @@ In general I'm happy to accept patches that are well written, have accompanying 
 # Before you start
 If you haven't already done so, please follow the steps in [Getting Started](Getting-Started-Developing).
 
-## Other useful software
-* [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files. I really recommend this if you're going to fidget with the UI.
-* [ScenicView](http://fxexperience.com/scenic-view/) Inspect the node structure and CSS classes of any running JavaFX application.
-* [WixToolset](http://wixtoolset.org/) Needed only if you plan on building installers. 
-
 # Work flow
 LSML uses a pull-request based work flow. The general work flow is something like this:
 
