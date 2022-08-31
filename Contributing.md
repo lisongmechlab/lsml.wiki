@@ -6,7 +6,7 @@ In LSML all work is done towards specific issues in the [LSML issue tracker](htt
 In general I'm happy to accept patches that are well written, have accompanying unit tests and solve some issue on the issue tracker. Patches must be provided under GPLv3 and come with class level and public method JavaDocs.
 
 # Required software
-Follow the steps in [setting up the development environment](Dev-Env-Setup).
+Follow the steps in [Getting Started](Getting-Started-Developing).
 
 ## Other useful software
 * [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files. I really recommend this if you're going to fidget with the UI.
