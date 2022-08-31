@@ -14,6 +14,7 @@
   * [Getting Started](Getting-Started-Developing)
   * [Style Guide](Style-Guide)
   * [How To Contribute](Contributing)
+  * [Reading Game Files](Reading-Game-Files)
   * [Application Architecture](Dev-Architecture)
   * [Building a Release](Dev-Building-a-Release)
   * [Maths](Dev-Maths)
