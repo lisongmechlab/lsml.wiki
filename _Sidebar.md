@@ -11,7 +11,7 @@
   * [Adding custom mechs](Custom-Mechs)
   * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
-  * [Environment Setup](Dev-Env-Setup)
+  * [Getting Started](Getting-Started-Developing)
   * [How To Contribute](Dev-Contributing)
   * [Application Architecture](Dev-Architecture)
   * [Building a Release](Dev-Building-a-Release)
