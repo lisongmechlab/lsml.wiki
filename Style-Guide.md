@@ -4,6 +4,16 @@ LSML avoids reinventing the wheel and uses the [Google Java Style Guide](https:/
 # Language
 LSML uses British English. Comments, UI and other text and documentation shall use British English and shall strive to use correct punctuation, be crisp, and be free of spelling and grammatical errors.
 
+# Error Handling
+LSML uses exceptions in the code base and as such code should alwas strive to have strong [exception safety](https://en.wikipedia.org/wiki/Exception_safety).
+
+In general, errors that result from unexpected sources (file I/O, network errors, etc) result in exceptions that can be caught and handled at suitable levels in the code or let propagate all the way out to the default exception handler that will show an error dialogue to the user if they are severe enough. The application in general is robust enough that often one can keep using it even after unhandled exceptions are thrown but the user is always recommended to save their garage to a new file and restart the application.
+
+Errors that are expected (user did something that shouldn't work) typically, but not always use return codes to indicate success or failure. In some cases where passing the return codes down a long call chain would create a lot of code, exceptions are used to simplify and strict exception safety is required. The `Command` system is one example of where this approach is taken to simplify the error handling.
+
+# (Un)Parity with PGI
+It's an explicit non-goal of LSML to emulate all choices that have been made by PGI in their data files and UX. Instead LSML aims to provide a consistent developer experience where as far as possible everything is handled in a uniform way in the code and the UI is designed to be the best it can be without being beholden to following patterns established by PGI.
+
 # Best Practices
 Through out this section please keep in mind the LSML is a big project, has a very low maintenance budget, and users have fast CPUs. It's much more important to reduce maintenance overhead by writing simple and clean code wherever possible, than to produce optimally fast code.
 
