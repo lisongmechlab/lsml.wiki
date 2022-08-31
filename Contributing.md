@@ -12,6 +12,7 @@ LSML uses a pull-request based work flow. The general work flow is something lik
 1. Pick an issue to work on in the [LSML issue tracker](https://github.com/lisongmechlab/lsml/issues). If there doesn't exist a suitable issue create a new one and wait for it to be approved. Commits without an issue referenced will be rejected.
 1. Create or [sync your fork's `develop` branch to upstream](https://docs.github.com/en/get-started/quickstart/fork-a-repo#configuring-git-to-sync-your-fork-with-the-original-repository).
 1. Assign the issue to yourself or let a contributor know that you'd like to work on it. Ask a contributor for input on the problem, they may be able to provide useful insights.
+1. Optionally (highly recommended) create a feature branch for your fix. This makes rebasing later easier if needed.
 1. Make your changes.
 1. Make sure that everything uses UTF-8 encoding.
 1. Check for spelling and proper grammar in comments etc.
