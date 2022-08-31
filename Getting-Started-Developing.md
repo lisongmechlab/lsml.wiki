@@ -1,7 +1,7 @@
 First of all, thank you for considering contributing to LSML!
 
 # Installing the correct JDK
-Please install the JDK of current minimum Java version required for LSML which is Oracle JDK 8u301. It has to be Oracle JDK[^1]. This is so that as developers we can make sure that the applicationi runs on the minimum version.
+Please install the JDK of current minimum Java version required for LSML which is Oracle JDK 8u301. It has to be Oracle JDK[^1]. This is so that as developers we can make sure that the application runs on the minimum version.
 
 Due to compatibility issues, upgrading to Java 9+ has [proven hard](https://github.com/EmilyBjoerk/lsml/issues/714).
 
