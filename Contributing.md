@@ -4,7 +4,7 @@ In LSML all work is done towards specific issues in the [LSML issue tracker](htt
 In general I'm happy to accept patches that are well written, have accompanying unit tests and solve some issue on the issue tracker. Patches must be provided under GPLv3 and come with class level and public method JavaDocs. Each PR must affirmatively state that you hand over copyright over the changes made in the PR to LSML so that the license of LSML remains intact.
 
 # Before you start
-If you haven't already done so, please follow the steps in [Getting Started](Getting-Started-Developing).
+If you haven't already done so, please follow the steps in [Getting Started](Getting-Started-Developing) and check out the [Style Guide](Style-Guide).
 
 # Work flow
 LSML uses a pull-request based work flow. The general work flow is something like this:
