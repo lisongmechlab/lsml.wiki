@@ -1,12 +1,10 @@
-This section intends to help you get up to speed on contributing to LSML.
-
 # Philosophy
 In LSML all work is done towards specific issues in the [LSML issue tracker](https://github.com/EmilyBjoerk/lsml/issues). If there is something you want to fix or improve you need to first create an issue on the issue tracker. It may already be worked on by some one else. This is so that work can be tracked and that I can make patch notes that include all changes easily. 
 
-In general I'm happy to accept patches that are well written, have accompanying unit tests and solve some issue on the issue tracker. Patches must be provided under GPLv3 and come with class level and public method JavaDocs.
+In general I'm happy to accept patches that are well written, have accompanying unit tests and solve some issue on the issue tracker. Patches must be provided under GPLv3 and come with class level and public method JavaDocs. Each PR must affirmatively state that you hand over copyright over the changes made in the PR to LSML so that the license of LSML remains intact.
 
-# Required software
-Follow the steps in [Getting Started](Getting-Started-Developing).
+# Before you start
+If you haven't already done so, please follow the steps in [Getting Started](Getting-Started-Developing).
 
 ## Other useful software
 * [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files. I really recommend this if you're going to fidget with the UI.
@@ -16,12 +14,15 @@ Follow the steps in [Getting Started](Getting-Started-Developing).
 # Work flow
 LSML uses a pull-request based work flow. The general work flow is something like this:
 
-1. Fork and do your changes in your fork.
-1. Pick an issue to work on in the [LSML issue tracker](https://github.com/EmilyBjoerk/lsml/issues). If there doesn't exist a suitable issue create a new one and wait for it to be approved. Commits without an issue referenced will be rejected. 
-1. Make sure new files have the GPLv3 preamble. (copy paste from existing files)
-1. Make sure that everything uses UTF-8 encoding or the request is rejected!
-1. Make sure that `gradle check` passes.
-1. Create a [pull request](https://help.github.com/categories/collaborating-with-issues-and-pull-requests/).
+1. Pick an issue to work on in the [LSML issue tracker](https://github.com/lisongmechlab/lsml/issues). If there doesn't exist a suitable issue create a new one and wait for it to be approved. Commits without an issue referenced will be rejected.
+1. Create or [sync your fork's `develop` branch to upstream](https://docs.github.com/en/get-started/quickstart/fork-a-repo#configuring-git-to-sync-your-fork-with-the-original-repository).
+1. Assign the issue to yourself or let a contributor know that you'd like to work on it. Ask a contributor for input on the problem, they may be able to provide useful insights.
+1. Make your changes.
+1. Make sure that everything uses UTF-8 encoding.
+1. Check for spelling and proper grammar in comments etc.
+1. Make sure that `gradle check` passes. You can use `./gradlew spotlessJavaApply` to fix any formatting errors.
+1. Create a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/) and mention the issue that the PR is fixing and other necessary info in the PR comment.
+1. In the event that the `develop` branch changed in a way to create a collision with your PR you may need to resolve those. Please prefer to [rebase](https://docs.github.com/en/get-started/using-git/about-git-rebase) upon `develop` in that case.
 
 # Pre-Pull-Request-Checklist
 * Do all new files include the GPLv3 preamble? (copy paste from existing files)
