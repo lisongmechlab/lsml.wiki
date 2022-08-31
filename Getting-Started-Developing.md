@@ -35,17 +35,6 @@ Make sure that encoding is set to UTF-8 for all files and set the spellchecker t
 
 Make sure that you can build and run LSML from the IDE. The class to launch is: `org.lisoft.lsml.view_fx.LiSongMechLab`
 
-Congratulations! You're all done to start developing.
-
-# Fixing as Issue
-
-1. Find an issue to work on, all pull requests must be addressing an existing issue. Feel free to create one if needed. 
-1. Check in with other contributors, they might have some valuable insight before you get started.
-1. Assign the issue to yourself.
-1. [Update your fork to be up-to-date with upstream](https://docs.github.com/en/get-started/quickstart/fork-a-repo#configuring-git-to-sync-your-fork-with-the-original-repository).
-1. Make your code changes.
-1. Make sure that `./gradlew check` passes. You can use `./gradlew spotlessJavaApply` to fix any formatting errors. Pull requests that do not pass `./gradle check` as tested by the automated CI system will not be merged until the checks pass.
-1. Create a commit and [pull request](https://docs.github.com/en/get-started/quickstart/contributing-to-projects).
-1. In the event that the `develop` branch changed in a way to create a collision with your PR you may need to resolve those. Please prefer to [rebase](https://docs.github.com/en/get-started/using-git/about-git-rebase) upon `develop` in that case.
+Congratulations! You're all done to start developing. Hope on over to [Contributing](Contributing) to create your first fix!
 
 [^1]: LSML uses JavaFX which is not bundled with other JDKs than oracle. There's a free standing JavaFX dependency, but that requires Java 11+, and LSML is prevented from upgrading by dependencies that don't play nice with Java 9+.
