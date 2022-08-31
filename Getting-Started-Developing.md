@@ -35,7 +35,7 @@ Make sure that encoding is set to UTF-8 for all files and set the spellchecker t
 
 Make sure that you can build and run LSML from the IDE. The class to launch is: `org.lisoft.lsml.view_fx.LiSongMechLab`
 
-Congratulations! You're all done to start developing. Hope on over to [Contributing](Contributing) to create your first fix!
+Congratulations! You're all done to start developing. Check out the [Style Guide](Style-Guide) and hop on over to [Contributing](Contributing) to create your first fix!
 
 # Other useful software
 * [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files. I really recommend this if you're going to fidget with the UI.
