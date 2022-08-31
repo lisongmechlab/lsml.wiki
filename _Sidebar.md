@@ -12,7 +12,7 @@
   * [Reporting Bugs](Reporting-Issues)
 * Developer Manual
   * [Getting Started](Getting-Started-Developing)
-  * [How To Contribute](Dev-Contributing)
+  * [How To Contribute](Contributing)
   * [Application Architecture](Dev-Architecture)
   * [Building a Release](Dev-Building-a-Release)
   * [Maths](Dev-Maths)
