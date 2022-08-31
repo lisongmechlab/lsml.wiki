@@ -59,15 +59,9 @@ Nesting of branch statements hurts readability as the different branches become 
 ## Optimize design and algorithms
 LSML is a user driven desktop application with a slow update rate. Performance is rarely as issue, but maintenance is. When designing new code, make sure that the high level design and algorithms are correct and sufficient performance should follow naturally with readable code.
 
-Optimisation on the source level should only be undertaken if there are benchmarks that indicate that it's necessary and higher level design and algorithm improvements are not possible.
+Optimisation on the source level should only be undertaken if there are benchmarks that indicate that it's necessary and higher level design and algorithm improvements are not possible. In particular pre-mature optimization at the cost of readability or best practices is frowend upon.
 
 The [Wikipedia article on Optimization](https://en.wikipedia.org/wiki/Program_optimization) is a good read.
 
 ## In summary
 While not an exhaustive list, there are other best practices as well, these are some of the more common and critical rules of thumb to follow when writing code in LSML. If properly applied these best practices should result in [minimal code](https://www.coderslexicon.com/minimalism-in-code/). And minimal code is good, the less code we write, the less code we have to maintain.
-
-
-
-* Avoid Premature Optimisation
-  + Start here: [wiki: Optimization](https://en.wikipedia.org/wiki/Program_optimization)
-  + LSML is a user driven desktop application with a low update rate. As such performance is rarely a concern and the programmer should stop optimizing at the algorithm level unless there is empirical data indicating that further performance improvement is necessary. Unless there's a proven need, always prefer readability and maintainability
