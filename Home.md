@@ -19,7 +19,7 @@ There are several unique features that make LSML desirable:
 Cool, I'm sold, how do I use it?
 
 ## Installation
-Install [Java 8](https://www.java.com/en/download/manual.jsp) (not 9 or above, it has to be 8) update 301 or later. Then [download](https://github.com/EmilyBjoerk/lsml/releases/latest) the latest release and install it.
+[Download](https://github.com/EmilyBjoerk/lsml/releases/latest) the latest release and install it.
 
 When starting the game for the first time, it will look for MWO installations. If your game is installed in a default location it will just use that, otherwise you will be prompted to browse to the game install or to let the program search for it(could take a while depending on how big your hard drives are), or you can just use the bundled (potentially old and out of date) game data files if you don't have a game install.
 
