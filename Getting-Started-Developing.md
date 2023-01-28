@@ -32,7 +32,9 @@ Make sure that you can build and run LSML from the IDE. The class to launch is: 
 
 Congratulations! You're all done to start developing. Check out the [Style Guide](Style-Guide) and hop on over to [Contributing](Contributing) to create your first fix!
 
-# Other useful software
+# Other useful Software/Links
 * [Scenebuilder](http://gluonhq.com/labs/scene-builder/) WYSIWYG editor for FXML UI files. I really recommend this if you're going to fidget with the UI.
 * [ScenicView](http://fxexperience.com/scenic-view/) Inspect the node structure and CSS classes of any running JavaFX application.
 * [WixToolset](http://wixtoolset.org/) Needed only if you plan on building installers. 
+* [modena.css](https://gist.github.com/maxd/63691840fc372f22f470) the base CSS stylesheet that defines a lot of theming rules for CSS.
+* [JavaFX CSS Reference](https://docs.oracle.com/javafx/2/api/javafx/scene/doc-files/cssref.html) Helpful when theming.
