@@ -25,9 +25,6 @@ A: Make sure you haven’t extracted any of the .pak files into the game install
 **Q: I don’t want to keep updating a piece of software every second tuesday… Other than MWO...**  
 A: You don’t have to! It’ll parse your game install directly. As soon as you’ve patched, LSML is up to date with the latest changes (bar format changes to the game files in which case you need to patch :3).
 
-**Q: I can't start the program on Windows 8. Is Windows 8 supported?**  
-A: Windows 8 is supported but a bug in the Java VM causes a registry write to fail because of insufficient permissions. The solution is to start the program as Administrator the first time, or if you don't want to do that, you can edit the registry manually. Please see this page for more info: [Windows 8 Problems](Windows-8-problems). **UPDATE: This has been resolved.**
-
 **Q: Where are the program settings stored?**    
 A: Depends on your OS. On Linux/Mac: `~/.lsml.xml`. On Windows 7: `C:\Users\%USERNAME%\AppData\Roaming\lsml_settings.xml`. On other Windows versions in similar locations.
 
@@ -35,4 +32,4 @@ A: Depends on your OS. On Linux/Mac: `~/.lsml.xml`. On Windows 7: `C:\Users\%USE
 A: Yes you can on [Patreon](https://www.patreon.com/LSML). Unfortunately I cannot accept donations through PayPal as they have a tendency to freeze accounts that accept donations that are not a registered non-profit organization or a charitable cause. And no matter how I twist and turn it, I'm not a charitable cause...
 
 **Q: Why is my firewall asking to allow LSML to connect to the internet?**
-A: Most likely you're seeing the Java Update Checker trying to connect to the internet not LSML. LSML will only ever communicate over the internet to download from, or upload builds to http://mwo.smurfy-net.de on your explicit request, or if you have allowed automatic checking for updates. LSML will open a listening port on localhost (127.0.0.1) to be able to open LSML links in the current window (as opposed to opening a new window each time). This port cannot be used to receive or transmit data to the internet. But if you have your tinfoil cap on, you can disallow LSML to bind a port in your firewall and LSML will function as normal but you need to manually import links (Mech->Import on the menubar).
+A: LSML will only ever communicate over the internet if you have allowed automatic checking for updates. LSML will open a listening port on localhost (127.0.0.1) to be able to open LSML links in the current window (as opposed to opening a new window each time). This port cannot be used to receive or transmit data to the internet. But if you have your tinfoil cap on, you can disallow LSML to bind a port in your firewall and LSML will function as normal but you need to manually import links (Mech->Import on the menubar).
