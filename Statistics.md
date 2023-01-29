@@ -63,7 +63,7 @@ The heat is calculated as part of the simulation and is also an expected value o
 
 These metrics are more useful than alpha strike if you're designing a 'Mech with RACs and MGs as it will show you the outcome of being on target for the duration. It's also more useful than alpha strike for X-boats where you stagger groups of weapons that would otherwise generate ghost heat by 0.5 seconds.
 
-## Optimal DPS
+## Damage Per Second
 
 ### Sustained DPS
 This metric assumes a heat saturated engagement. Long fights, hot maps etc where you're up against the heat cap constantly. It assumes that you will prioritize the most heat effective weapons first (damage per heat, DPH) and fire them in a way to not trigger ghost heat (staggered firing).
