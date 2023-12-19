@@ -1,5 +1,4 @@
 * [Home](https://github.com/EmilyBjoerk/lsml/wiki)
-* [Screenshots](Screenshots)
 * User Manual
   * [Cooldowns VS Firing Period](Cooldowns)
   * [Garage](Garage)
