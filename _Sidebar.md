@@ -18,4 +18,3 @@
   * [Application Architecture](Dev-Architecture)
   * [Building a Release](Dev-Building-a-Release)
   * [Maths](Dev-Maths)
-* [Legal & License](Legal)
